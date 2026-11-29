@@ -1,0 +1,13 @@
+relation,frame_n,selected_n,frame_evidence_rate,selected_evidence_rate,frame_median_size,selected_median_size,frame_median_links,selected_median_links,selected_size_bins
+affiliation,33,3,0.333,0.333,24279,11199,100,100,"0:1,1:1,2:1"
+award received,32,3,0.594,0.667,7858.0,8919,100.0,78,"0:1,1:1,2:1"
+cast member,35,3,0.771,0.667,8740,10330,100,100,"0:1,1:1,2:1"
+director,35,3,0.857,1.0,9047,9700,100,100,"0:1,1:1,2:1"
+head of government,33,3,0.455,0.333,17791,18758,100,100,"0:1,1:1,2:1"
+is the study of,34,3,0.735,0.667,30955.5,36033,100.0,100,"0:1,1:1,2:1"
+located in the administrative territorial entity,29,3,0.966,1.0,39192,40470,100,100,"0:1,1:1,2:1"
+place of birth,32,3,0.625,0.667,52344.0,22080,97.5,90,"0:1,1:1,2:1"
+place of death,30,3,0.7,0.667,47818.5,38621,100.0,100,"0:1,1:1,2:1"
+producer,35,3,0.343,0.333,7515,7515,100,100,"0:1,1:1,2:1"
+production company,35,3,0.229,0.333,11022,16801,100,100,"0:1,1:1,2:1"
+ALL,363,33,0.595,0.606,16801,16801,100,100,"0:11,1:11,2:11"

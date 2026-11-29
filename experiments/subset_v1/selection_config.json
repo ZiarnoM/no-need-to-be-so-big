@@ -1,0 +1,26 @@
+{
+  "created_utc": "2026-11-29T17:22:09.616469+00:00",
+  "input": "data/input/Favel_train_reified.nt",
+  "input_sha256": "abfc39d13e886b7efd90876cd5feaffc0ac253f71f4420407c481e91bdf4b007",
+  "candidates": "experiments/subset_v1/candidates.csv",
+  "output": "data/input/favel_train_subset_v1.nt",
+  "seed": 42,
+  "per_relation": 3,
+  "size_bins": 3,
+  "unique_subjects": true,
+  "frame_size": 363,
+  "selected": 33,
+  "selected_by_relation": {
+    "affiliation": 3,
+    "award received": 3,
+    "cast member": 3,
+    "director": 3,
+    "head of government": 3,
+    "is the study of": 3,
+    "located in the administrative territorial entity": 3,
+    "place of birth": 3,
+    "place of death": 3,
+    "producer": 3,
+    "production company": 3
+  }
+}
