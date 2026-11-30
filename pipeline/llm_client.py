@@ -125,7 +125,13 @@ class LLMQuery:
                     "error": None,
                 }
             except Exception as exc:  # requests errors, JSON errors, HTTP errors
-                last_error = exc
+                detail = ""
+                if isinstance(exc, requests.HTTPError) and exc.response is not None:
+                    try:
+                        detail = " | " + exc.response.text[:500]
+                    except Exception:
+                        pass
+                last_error = f"{exc}{detail}"
                 if attempt < self.retries:
                     time.sleep(2 ** attempt)
 
@@ -140,7 +146,7 @@ class LLMQuery:
             "done_reason": None,
             "seconds": time.perf_counter() - started,
             "attempts": self.retries,
-            "error": repr(last_error),
+            "error": last_error,
         }
 
     # Backwards-compatible wrapper: the upstream extractor used a string.
