@@ -182,6 +182,36 @@ python tools/summarize_run.py results/subset_v1 \
     --manifest experiments/subset_v1/manifest.csv
 ```
 
+`summarize_run.py` reports calls/errors/truncation. `analyze_runs.py` adds the
+**useful-coverage** view — statements with at least one non-`No Response` output,
+entity vs linked answer rates, per-relation coverage — and writes
+`analysis_models.csv`, `analysis_per_relation.csv`, `analysis_statements.csv`:
+
+```bash
+python tools/analyze_runs.py results/subset_v1 \
+    --manifest experiments/subset_v1/manifest.csv
+```
+
+### Results notebook
+
+`notebooks/02_results_analysis.ipynb` is the presentation version. It reads the
+run dirs and the faithfulness judgments (`faithfulness_all.csv`) and shows the
+model comparison, per-relation coverage, evidence depth, link economics, paired
+statistics, all judged pages, groundedness and qualitative examples.
+
+The notebook is committed with saved outputs, so it can be read without
+re-running. If you want to execute it, it looks for
+`~/vastai_results/results/subset_v1` first and falls back to `results/subset_v1`;
+the faithfulness section additionally needs `faithfulness_all.csv` next to the
+results (generated during the local analysis and not committed, like the run data).
+
+```bash
+cd notebooks
+jupyter lab 02_results_analysis.ipynb
+```
+
+The CLI writes the analysis CSVs; the notebook writes figures under `figures/`.
+
 ## Running on a GPU host (vast.ai)
 
 On a fresh Ubuntu/CUDA instance:
