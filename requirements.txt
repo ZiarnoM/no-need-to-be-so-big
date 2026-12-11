@@ -6,6 +6,7 @@ transformers==4.41.2
 maverick-coref==1.0.3
 fastcoref==2.1.6
 spacy==3.7.5
+click  # spaCy 3.7 CLI imports it; recent typer no longer pulls it in
 en-core-web-sm @ https://github.com/explosion/spacy-models/releases/download/en_core_web_sm-3.7.1/en_core_web_sm-3.7.1-py3-none-any.whl
 numpy==1.26.4
 rdflib==7.0.0

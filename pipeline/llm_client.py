@@ -93,6 +93,10 @@ class LLMQuery:
 
     def query(self, page_content: str, entity1: str, entity2: str, model: str) -> dict:
         prompt = self.generate_relationship_prompt(entity1, entity2, page_content)
+        return self.generate(prompt, model)
+
+    def generate(self, prompt: str, model: str) -> dict:
+        """Send any prompt; same options, retries and result fields as ``query``."""
         payload = self.build_payload(model, prompt)
         headers = {"X-Api-Key": self.api_key} if self.api_key else {}
 

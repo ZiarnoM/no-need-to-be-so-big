@@ -13,4 +13,5 @@ results/*
 !results/.gitkeep
 *.log
 data/cache/
+data/kg/
 

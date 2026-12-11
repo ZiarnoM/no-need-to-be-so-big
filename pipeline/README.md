@@ -90,3 +90,48 @@ python pipeline/extractor.py deepseek-r1:14b \
 
 `pipeline/extractor.py` imports `llm_client.py` from the same directory, so run
 it as a script (the directory is put on `sys.path` automatically).
+
+## Triple extraction and small graphs (`triples.py`)
+
+ShallKnow steps 4–5 (paper Sect. 4.5–4.7) on a finished run dir:
+
+```bash
+python pipeline/triples.py results/subset_v1/deepseek-r1_14b \
+    --manifest experiments/subset_v1/manifest.csv
+# all runs at once
+bash scripts/run_triples.sh
+```
+
+For every useful page (`coref_text_llm` not `No Response`):
+
+1. spaCy sentence split;
+2. **primary** extraction: REBEL (`Babelscape/rebel-large`) per sentence, with
+   predicates from Wikidata properties (S, for G* = G ∪ S);
+3. **secondary** extraction when primary gives fewer than θ = 2/3 · #sentences
+   triples: spaCy NER plus the upstream LLM triple prompt (`Prompts/Readme.md`),
+   keeping only triples between listed entities (S', for G+ = G ∪ S'). The LLM is
+   `--secondary-model` (default: the run's own model; `none` turns the step off);
+4. linking: claim entities by their benchmark title (also without the
+   `(disambiguator)`), other surface forms by English Wikipedia title (redirects
+   followed, disambiguation pages rejected) → Wikidata QID, otherwise
+   `http://dice-research.org/entity/<name>`. A predicate maps to `wdt:P…` on an exact
+   English label match (or an alias of 2+ words), otherwise
+   `http://dice-research.org/P-<phrase>`. Years, dates and numbers become literals.
+
+Output in `<run_dir>/triples/`:
+
+| file | content |
+|---|---|
+| `triples.jsonl` | every triple with surface forms, IRIs, stage, page and statement |
+| `pages.jsonl` | per page: sentences, θ, primary count, secondary trigger, NER list |
+| `graphs/<statement_id>.nt` | the **small graph** of one statement (S ∪ S' of its pages) |
+| `S_primary.nt`, `S_secondary.nt`, `S_all.nt` | unions for G*, G+, G** |
+| `graph_stats.csv` | per statement: size, linked nodes, whether the claim triple is in the graph, subject–object path length |
+| `llm_cache.jsonl` | secondary LLM replies; a rerun only calls the LLM for new prompts |
+
+Lookups are cached in `data/cache/entity_links.json`, shared by all runs. With
+`--offline` (cache only) a rerun gives identical files.
+
+Deviations from the paper: REBEL only (no Relik), Wikipedia-title linking
+instead of mGENRE, no domain/range filter and no dedup against Wikidata yet
+(both need the reference graph G).

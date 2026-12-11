@@ -212,6 +212,50 @@ jupyter lab 02_results_analysis.ipynb
 
 The CLI writes the analysis CSVs; the notebook writes figures under `figures/`.
 
+## Triples and small graphs
+
+After the extraction runs, `pipeline/triples.py` extracts RDF triples from the
+coreference-resolved paragraphs (REBEL, plus an LLM secondary step when REBEL finds
+too few) and writes one small graph per statement and the unions S / S' used for
+G*, G+ and G**. Details are in `pipeline/README.md`.
+
+```bash
+bash scripts/run_triples.sh                      # every run in results/subset_v1
+SECONDARY_MODEL=none bash scripts/run_triples.sh # REBEL only
+```
+
+## Reference graph G and the comparison G vs G*/G+/G**
+
+The paper appends the shallow triples to the whole Wikidata dump (G). Path-based
+fact checkers only look at short paths between a claim's subject and object, so we
+build a local Wikidata subgraph instead: all `wdt:` edges of the claim entities and
+of every entity in the extracted triples, up to 200 incoming edges per entity, and
+the edges between the claim entities' neighbours (paths up to length 3). The claim
+triple of every statement is removed from G.
+
+Build G **once, after the triples of all models exist**, so every model is compared
+on the same G:
+
+```bash
+python tools/build_kg.py \
+    --manifest experiments/subset_v1/manifest.csv \
+    --triples results/subset_v1/*/triples/triples.jsonl \
+    --out data/kg/subset_v1
+
+python tools/kg_compare.py --kg data/kg/subset_v1 \
+    --runs results/subset_v1/deepseek-r1_14b results/subset_v1/gemma4_e2b
+```
+
+SPARQL answers are cached in `data/cache/wdqs/`; `--offline` rebuilds from the cache
+only. Wikidata changes over time, so share `data/kg/subset_v1/` (or the cache) with
+the team instead of rebuilding on each machine; `kg_config.json` records the sha256.
+
+`kg_compare.py` writes `kg_summary.csv` (per model and variant: new triples not in G,
+share of statements whose subject and object are joined directly / within 2 / within
+3 hops, statements that gained a path) and `kg_paths.csv` (per statement). With false
+statements in the manifest (`truth` column) it also reports the AUROC of a
+shortest-path baseline.
+
 ## Running on a GPU host (vast.ai)
 
 On a fresh Ubuntu/CUDA instance:
@@ -274,5 +318,8 @@ save order, response prefix) are deviations from the paper and are listed in
 - [x] exploratory analysis of the datasets (milestone 2)
 - [x] fixed subset for the model comparison (33 statements, 3 per relation, seed 42; see `experiments/subset_v1/`)
 - [x] GPU-host workflow: setup/run scripts, shared Wikipedia cache, deterministic order, per-call metadata
-- [ ] baseline run with `deepseek-r1:14b`
-- [ ] smaller / quantized models
+- [x] baseline run with `deepseek-r1:14b`, `gemma4:e2b`, `qwen3.5:2b` (see `notebooks/02_results_analysis.ipynb`)
+- [x] triple extraction and per-statement small graphs (`pipeline/triples.py`)
+- [x] reference graph G (Wikidata subgraph, `tools/build_kg.py`) and G vs G*/G+/G** comparison (`tools/kg_compare.py`)
+- [ ] false statements in the subset
+- [ ] path-based fact checking and AUROC per model
