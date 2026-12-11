@@ -1,0 +1,4 @@
+<http://dice-research.org/entity/American_Pie> <http://www.wikidata.org/prop/direct/P161> <http://www.wikidata.org/entity/Q312129> .
+<http://dice-research.org/entity/American_Pie_film_series> <http://www.wikidata.org/prop/direct/P161> <http://www.wikidata.org/entity/Q312129> .
+<http://www.wikidata.org/entity/Q1219310> <http://www.wikidata.org/prop/direct/P161> <http://www.wikidata.org/entity/Q312129> .
+<http://www.wikidata.org/entity/Q312129> <http://www.wikidata.org/prop/direct/P1441> <http://dice-research.org/entity/American_Pie> .

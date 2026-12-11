@@ -1,0 +1,23 @@
+run,relation,statements_total,statements_covered,coverage,output_records
+deepseek-r1_14b,affiliation,3,3,1.0,18
+deepseek-r1_14b,award received,3,3,1.0,20
+deepseek-r1_14b,cast member,3,3,1.0,23
+deepseek-r1_14b,director,3,3,1.0,21
+deepseek-r1_14b,head of government,3,3,1.0,20
+deepseek-r1_14b,is the study of,3,3,1.0,22
+deepseek-r1_14b,located in the administrative territorial entity,3,3,1.0,24
+deepseek-r1_14b,place of birth,3,3,1.0,24
+deepseek-r1_14b,place of death,3,3,1.0,24
+deepseek-r1_14b,producer,3,3,1.0,24
+deepseek-r1_14b,production company,3,3,1.0,21
+gemma4_e2b,affiliation,3,3,1.0,18
+gemma4_e2b,award received,3,3,1.0,20
+gemma4_e2b,cast member,3,3,1.0,23
+gemma4_e2b,director,3,3,1.0,21
+gemma4_e2b,head of government,3,3,1.0,20
+gemma4_e2b,is the study of,3,3,1.0,22
+gemma4_e2b,located in the administrative territorial entity,3,3,1.0,24
+gemma4_e2b,place of birth,3,3,1.0,24
+gemma4_e2b,place of death,3,3,1.0,24
+gemma4_e2b,producer,3,3,1.0,24
+gemma4_e2b,production company,3,3,1.0,21

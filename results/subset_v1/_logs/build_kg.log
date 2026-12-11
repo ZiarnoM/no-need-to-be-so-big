@@ -1,0 +1,31 @@
+33 statements (0 not linked), 65 claim entities, 279 entities from 2 triples files -> 284 seeds
+    retry 1: SELECT ?s ?p ?o WHERE { VALUES ?s { wd:Q1494230 wd:Q1538 wd:Q153987 wd:Q15675634 wd:Q16246...
+    retry 1: SELECT ?s ?p ?o WHERE { VALUES ?s { wd:Q5061958 wd:Q506240 wd:Q5159523 wd:Q52 wd:Q520549 w...
+    retry 2: SELECT ?s ?p ?o WHERE { VALUES ?s { wd:Q5061958 wd:Q506240 wd:Q5159523 wd:Q52 wd:Q520549 w...
+hop 1 out: 10411 edges (280s)
+    retry 1: SELECT ?s ?p ?o WHERE { VALUES ?o { wd:Q11042 } ?prop wikibase:directClaim ?p . ?s ?p ?o ....
+    retry 1: SELECT ?s ?p ?o WHERE { VALUES ?o { wd:Q136822 } ?prop wikibase:directClaim ?p . ?s ?p ?o ...
+    retry 1: SELECT ?s ?p ?o WHERE { VALUES ?o { wd:Q1904 } ?prop wikibase:directClaim ?p . ?s ?p ?o . ...
+hop 1 in: 100/284 seeds, 22944 edges (911s)
+hop 1 in: 200/284 seeds, 34230 edges (1012s)
+hop 1 in: 284/284 seeds, 43082 edges (1132s)
+induced: 50/6770 neighbours, +134 edges (1132s)
+    retry 1: SELECT ?s ?p ?o WHERE { VALUES ?s { wd:Q115187642 wd:Q115199069 wd:Q115199452 wd:Q11520001...
+induced: 1050/6770 neighbours, +5173 edges (1154s)
+induced: 2050/6770 neighbours, +10772 edges (1186s)
+induced: 3050/6770 neighbours, +15131 edges (1212s)
+induced: 4050/6770 neighbours, +20370 edges (1247s)
+induced: 5050/6770 neighbours, +25291 edges (1287s)
+induced: 6050/6770 neighbours, +30545 edges (1313s)
+induced: 6770/6770 neighbours, +34182 edges (1345s)
+G: 77244 edges, 37105 nodes, 479 predicates; 15/33 claim triples were in Wikidata, 20 edges removed -> data/kg/subset_v1/G.nt
+G: 77244 edges, 37105 nodes; 33 linked statements
+           run         variant     new_triples     true_direct   true_path_le2   true_path_le3     true_gained  auroc_shortest_path
+             -               G               0             0.0           0.848             1.0               0            None
+deepseek-r1_14b              G*             318           0.727             1.0             1.0              25            None
+deepseek-r1_14b              G+               0             0.0           0.848             1.0               0            None
+deepseek-r1_14b             G**             318           0.727             1.0             1.0              25            None
+    gemma4_e2b              G*             233           0.545           0.939             1.0              19            None
+    gemma4_e2b              G+               0             0.0           0.848             1.0               0            None
+    gemma4_e2b             G**             233           0.545           0.939             1.0              19            None
+-> results/subset_v1/_kg/kg_summary.csv, results/subset_v1/_kg/kg_paths.csv

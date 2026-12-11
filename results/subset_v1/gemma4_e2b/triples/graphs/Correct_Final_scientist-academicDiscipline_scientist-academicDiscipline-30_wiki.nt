@@ -1,0 +1,6 @@
+<http://dice-research.org/entity/A_Once_and_Future_Discipline> <http://www.wikidata.org/prop/direct/P179> <http://dice-research.org/entity/Once_and_Future_Discipline> .
+<http://dice-research.org/entity/A_Once_and_Future_Discipline> <http://www.wikidata.org/prop/direct/P361> <http://dice-research.org/entity/Once_and_Future_Discipline> .
+<http://dice-research.org/entity/Once_and_Future_Discipline> <http://dice-research.org/P-has_part> <http://dice-research.org/entity/A_Once_and_Future_Discipline> .
+<http://dice-research.org/entity/Once_and_Future_Discipline> <http://www.wikidata.org/prop/direct/P156> <http://dice-research.org/entity/A_Once_and_Future_Discipline> .
+<http://www.wikidata.org/entity/Q1378247> <http://www.wikidata.org/prop/direct/P50> <http://www.wikidata.org/entity/Q1927177> .
+<http://www.wikidata.org/entity/Q1927177> <http://www.wikidata.org/prop/direct/P101> <http://www.wikidata.org/entity/Q1378247> .

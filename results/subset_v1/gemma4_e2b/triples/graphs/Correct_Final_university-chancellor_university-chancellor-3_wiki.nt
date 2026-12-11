@@ -1,0 +1,19 @@
+<http://dice-research.org/entity/Bill_Cavendish> <http://www.wikidata.org/prop/direct/P106> <http://www.wikidata.org/entity/Q33231> .
+<http://dice-research.org/entity/Chancellor_of_the_University_of_Derby> <http://dice-research.org/P-officeholder> <http://www.wikidata.org/entity/Q8006647> .
+<http://www.wikidata.org/entity/Q3183295> <http://www.wikidata.org/prop/direct/P131> <http://www.wikidata.org/entity/Q43475> .
+<http://www.wikidata.org/entity/Q3183295> <http://www.wikidata.org/prop/direct/P131> <http://www.wikidata.org/entity/Q971223> .
+<http://www.wikidata.org/entity/Q3183295> <http://www.wikidata.org/prop/direct/P488> <http://www.wikidata.org/entity/Q8006647> .
+<http://www.wikidata.org/entity/Q3687837> <http://www.wikidata.org/prop/direct/P108> <http://www.wikidata.org/entity/Q3183295> .
+<http://www.wikidata.org/entity/Q3687837> <http://www.wikidata.org/prop/direct/P69> <http://www.wikidata.org/entity/Q3183295> .
+<http://www.wikidata.org/entity/Q5267877> <http://www.wikidata.org/prop/direct/P131> <http://www.wikidata.org/entity/Q971223> .
+<http://www.wikidata.org/entity/Q5267877> <http://www.wikidata.org/prop/direct/P276> <http://www.wikidata.org/entity/Q971223> .
+<http://www.wikidata.org/entity/Q7167791> <http://www.wikidata.org/prop/direct/P22> <http://dice-research.org/entity/Lord_Burlington_father> .
+<http://www.wikidata.org/entity/Q7167791> <http://www.wikidata.org/prop/direct/P39> <http://www.wikidata.org/entity/Q373085> .
+<http://www.wikidata.org/entity/Q7167791> <http://www.wikidata.org/prop/direct/P40> <http://www.wikidata.org/entity/Q3687837> .
+<http://www.wikidata.org/entity/Q7167791> <http://www.wikidata.org/prop/direct/P40> <http://www.wikidata.org/entity/Q8006647> .
+<http://www.wikidata.org/entity/Q8006647> <http://www.wikidata.org/prop/direct/P106> <http://www.wikidata.org/entity/Q33231> .
+<http://www.wikidata.org/entity/Q8006647> <http://www.wikidata.org/prop/direct/P1619> "March 15, 2018" .
+<http://www.wikidata.org/entity/Q8006647> <http://www.wikidata.org/prop/direct/P22> <http://www.wikidata.org/entity/Q7167791> .
+<http://www.wikidata.org/entity/Q8006647> <http://www.wikidata.org/prop/direct/P39> <http://dice-research.org/entity/Chancellor_of_the_University_of_Derby> .
+<http://www.wikidata.org/entity/Q8006647> <http://www.wikidata.org/prop/direct/P569> "March 15, 2018" .
+<http://www.wikidata.org/entity/Q8006647> <http://www.wikidata.org/prop/direct/P69> <http://dice-research.org/entity/Buxton_Campus> .

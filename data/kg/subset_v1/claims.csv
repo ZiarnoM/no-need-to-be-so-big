@@ -1,0 +1,34 @@
+statement_id,relation,predicate,truth,subject_title,object_title,subject_qid,object_qid,claim_in_wikidata,pair_edges_in_wikidata
+Correct_Final_university-affiliation_university-affiliation-13_wiki,affiliation,P1416,1.0,Manonmaniam_Sundaranar_University,University_Grants_Commission_(India),Q12987221,Q3345459,False,0
+Correct_Final_university-affiliation_university-affiliation-30_wiki,affiliation,P1416,1.0,University_of_Sheffield,Association_of_Commonwealth_Universities,Q823917,Q593768,False,0
+Correct_Final_university-affiliation_university-affiliation-7_wiki,affiliation,P1416,1.0,Pondicherry_University,University_Grants_Commission_(India),Q283032,Q3345459,False,0
+Correct_Final_scientist-award_scientist-award-15_wiki,award received,P166,1.0,David_Gries,Taylor_Booth_(mathematician),Q4149745,Q7689885,False,0
+Correct_Final_scientist-award_scientist-award-16_wiki,award received,P166,1.0,Jonathan_D._Cohen,APA_Award_for_Distinguished_Scientific_Contributions_to_Psychology,Q60734693,Q17112655,True,1
+Correct_Final_scientist-award_scientist-award-29_wiki,award received,P166,1.0,J._Robert_Oppenheimer,Enrico_Fermi_Award,Q132537,Q931545,True,1
+Correct_Final_movie-starring_movie-starring-10_wiki,cast member,P161,1.0,Darling_(2007_Indian_film),Fardeen_Khan,Q1166355,Q731969,True,1
+Correct_Final_movie-starring_movie-starring-25_wiki,cast member,P161,1.0,Dark_Victory,Ronald_Reagan,Q771927,Q9960,True,1
+Correct_Final_movie-starring_movie-starring-6_wiki,cast member,P161,1.0,American_Wedding,Eugene_Levy,Q466423,Q312129,True,1
+Correct_Final_movie-director_movie-director-18_wiki,director,P57,1.0,Along_Came_Daffy,Friz_Freleng,Q4734439,Q457864,True,1
+Correct_Final_movie-director_movie-director-21_wiki,director,P57,1.0,Vampire_Circus,Robert_Young_(director),Q111788,Q3436568,True,1
+Correct_Final_movie-director_movie-director-2_wiki,director,P57,1.0,Valley_of_the_Giants_(film),William_Keighley,Q13512964,Q2092903,True,1
+Correct_Final_university-chancellor_university-chancellor-19_wiki,head of government,P6,1.0,University_of_Plymouth,"Jonathan_Kestenbaum,_Baron_Kestenbaum",Q1711558,Q1703216,False,0
+Correct_Final_university-chancellor_university-chancellor-22_wiki,head of government,P6,1.0,University_of_Strathclyde,"Robert_Smith,_Baron_Smith_of_Kelvin",Q1859178,Q328624,False,1
+Correct_Final_university-chancellor_university-chancellor-3_wiki,head of government,P6,1.0,University_of_Derby,"William_Cavendish,_Earl_of_Burlington",Q3183295,Q8006647,False,0
+Correct_Final_scientist-academicDiscipline_scientist-academicDiscipline-14_wiki,is the study of,P2578,1.0,Tracy_Palmer,Molecular_biology,Q21264797,Q7202,False,0
+Correct_Final_scientist-academicDiscipline_scientist-academicDiscipline-2_wiki,is the study of,P2578,1.0,Vincenzo_Di_Nicola,Clinical_psychology,Q7932229,Q199906,False,0
+Correct_Final_scientist-academicDiscipline_scientist-academicDiscipline-30_wiki,is the study of,P2578,1.0,Michael_Cole_(psychologist),Cultural_psychology,Q1927177,Q1378247,False,1
+Correct_Final_university-city_university-city-15_wiki,located in the administrative territorial entity,P131,1.0,Wilfrid_Laurier_University,"Milton,_Ontario",Q2166701,Q425057,False,0
+Correct_Final_university-city_university-city-27_wiki,located in the administrative territorial entity,P131,1.0,SNDT_Women's_University,Mumbai,Q7391831,Q1156,True,2
+Correct_Final_university-city_university-city-30_wiki,located in the administrative territorial entity,P131,1.0,University_of_Jammu,Jammu,Q7895569,Q255455,True,1
+Correct_Final_scientist-birthplace_scientist-birthplace-15_wiki,place of birth,P19,1.0,Robert_Bell_(Canadian_geologist),Toronto,Q914915,Q172,True,1
+Correct_Final_scientist-birthplace_scientist-birthplace-21_wiki,place of birth,P19,1.0,Lawrence_Alexander_Hardie,KwaZulu-Natal,Q19976039,Q81725,False,0
+Correct_Final_scientist-birthplace_scientist-birthplace-23_wiki,place of birth,P19,1.0,Sergi_Jikia,Martvili_Municipality,Q4160294,Q2511190,False,0
+Correct_Final_scientist-deathPlace_scientist-deathPlace-17_wiki,place of death,P20,1.0,David_Goodall_(botanist),Liestal,Q5240703,Q68972,True,1
+Correct_Final_scientist-deathPlace_scientist-deathPlace-18_wiki,place of death,P20,1.0,David_Gale,California,Q1174507,Q99,False,0
+Correct_Final_scientist-deathPlace_scientist-deathPlace-1_wiki,place of death,P20,1.0,George_de_Hevesy,Freiburg_im_Breisgau,Q76951,Q2833,True,2
+Correct_Final_movie-producer_movie-producer-0_wiki,producer,P162,1.0,Bosko's_Knight-Mare,Leon_Schlesinger,Q16844930,Q762558,False,0
+Correct_Final_movie-producer_movie-producer-33_wiki,producer,P162,1.0,Anandamanandamaye,Ramoji_Rao,Q16246629,Q7289797,False,0
+Correct_Final_movie-producer_movie-producer-3_wiki,producer,P162,1.0,Veeram_(2014_film),B._Venkatrama_Reddy,Q12989335,Q77461037,False,0
+Correct_Final_movie-productionCompany_movie-productionCompany-15_wiki,production company,P272,1.0,Davy_Crockett:_King_of_the_Wild_Frontier,Walt_Disney_Pictures,Q1093219,Q191224,False,0
+Correct_Final_movie-productionCompany_movie-productionCompany-28_wiki,production company,P272,1.0,At_the_Earth's_Core_(film),American_International_Pictures,Q1199617,Q465224,True,2
+Correct_Final_movie-productionCompany_movie-productionCompany-29_wiki,production company,P272,1.0,Garfield_Gets_Real,Davis_Entertainment,Q1494230,Q2579492,True,1

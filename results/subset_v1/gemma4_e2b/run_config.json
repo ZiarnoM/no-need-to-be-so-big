@@ -1,0 +1,20 @@
+{
+  "model": "gemma4:e2b",
+  "input": "data/input/favel_train_subset_v1.nt",
+  "input_sha256": "8d43413fbe543ceea3fd3d4fae0896f9a853b317cf82e7eccff0ae993c863f95",
+  "output_dir": "results/subset_v1/gemma4_e2b",
+  "wiki_cache": "data/cache/wiki_subset_v1",
+  "max_links": 3,
+  "link_cap": 50,
+  "limit": null,
+  "max_output_tokens": 4096,
+  "num_ctx": 32768,
+  "keep_alive": "10m",
+  "think": "auto",
+  "no_coref": false,
+  "coref_device": "auto",
+  "git_commit": "8417c54961b7444320d7c57f10e47e4b8cfcde2f",
+  "started_utc": "2026-12-11T12:41:50.955402+00:00",
+  "updated_utc": "2026-12-11T12:47:45.906868+00:00",
+  "finished_utc": "2026-12-11T12:47:45.906894+00:00"
+}

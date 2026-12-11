@@ -1,0 +1,107 @@
+
+=== results/subset_v1/deepseek-r1_14b -> results/subset_v1/deepseek-r1_14b/triples ===
+241 page records, 58 useful; run model=deepseek-r1:14b, secondary model=deepseek-r1:14b
+[1/58] Along_Came_Daffy: 1 sent, primary 13, secondary - | 10s
+[2/58] Friz_Freleng: 2 sent, primary 6, secondary - | 10s
+[3/58] A Bird in a Bonnet: 1 sent, primary 3, secondary - | 11s
+[4/58] Vampire_Circus: 4 sent, primary 13, secondary - | 13s
+[5/58] Robert_Young_(director): 3 sent, primary 6, secondary - | 15s
+[6/58] Valley_of_the_Giants_(film): 5 sent, primary 16, secondary - | 19s
+[7/58] Academy Awards: 1 sent, primary 2, secondary - | 19s
+[8/58] Anandamanandamaye: 5 sent, primary 16, secondary - | 23s
+[9/58] Veeram_(2014_film): 2 sent, primary 4, secondary - | 25s
+[10/58] B._Venkatrama_Reddy: 4 sent, primary 11, secondary - | 27s
+[11/58] Davy_Crockett:_King_of_the_Wild_Frontier: 13 sent, primary 38, secondary - | 31s
+[12/58] Adventure film: 9 sent, primary 28, secondary - | 35s
+[13/58] Garfield_Gets_Real: 6 sent, primary 28, secondary - | 36s
+[14/58] Darling_(2007_Indian_film): 6 sent, primary 21, secondary - | 38s
+[15/58] Dark_Victory: 2 sent, primary 5, secondary - | 38s
+[16/58] Ronald_Reagan: 4 sent, primary 10, secondary - | 40s
+[17/58] 14 July Revolution: 3 sent, primary 9, secondary - | 41s
+[18/58] Tracy_Palmer: 6 sent, primary 16, secondary - | 44s
+[19/58] Vincenzo_Di_Nicola: 5 sent, primary 12, secondary - | 47s
+[20/58] A Stranger in the Family: 5 sent, primary 14, secondary - | 49s
+[21/58] Cross-cultural psychology: 2 sent, primary 5, secondary - | 51s
+[22/58] Cultural_psychology: 6 sent, primary 17, secondary - | 51s
+[23/58] Abraham Maslow: 2 sent, primary 5, secondary - | 53s
+[24/58] Acculturation: 1 sent, primary 2, secondary - | 53s
+[25/58] David_Gries: 2 sent, primary 6, secondary - | 54s
+[26/58] Jonathan_D._Cohen: 3 sent, primary 8, secondary - | 55s
+[27/58] J._Robert_Oppenheimer: 3 sent, primary 6, secondary - | 57s
+[28/58] 1934 West Coast waterfront strike: 1 sent, primary 2, secondary - | 58s
+[29/58] Alvin M. Weinberg: 3 sent, primary 7, secondary - | 60s
+[30/58] Robert_Bell_(Canadian_geologist): 3 sent, primary 8, secondary - | 61s
+[31/58] Toronto: 3 sent, primary 8, secondary - | 62s
+[32/58] Lawrence_Alexander_Hardie: 4 sent, primary 17, secondary - | 63s
+[33/58] Baltimore Sun: 2 sent, primary 7, secondary - | 64s
+[34/58] Abkhazia: 3 sent, primary 9, secondary - | 66s
+[35/58] David_Goodall_(botanist): 3 sent, primary 7, secondary - | 67s
+[36/58] Agronomy: 3 sent, primary 10, secondary - | 68s
+[37/58] 1984 Winter Olympics: 3 sent, primary 9, secondary - | 69s
+[38/58] David_Gale: 4 sent, primary 11, secondary - | 70s
+[39/58] Alan J. Hoffman: 2 sent, primary 4, secondary - | 71s
+[40/58] George_de_Hevesy: 2 sent, primary 4, secondary - | 72s
+[41/58] Manonmaniam_Sundaranar_University: 4 sent, primary 19, secondary - | 73s
+[42/58] University_Grants_Commission_(India): 3 sent, primary 8, secondary - | 74s
+[43/58] Abul Kalam Azad: 2 sent, primary 5, secondary - | 75s
+[44/58] Association_of_Commonwealth_Universities: 2 sent, primary 5, secondary - | 76s
+[45/58] Pondicherry_University: 3 sent, primary 8, secondary - | 77s
+[46/58] AICTE: 3 sent, primary 10, secondary - | 77s
+[47/58] Jonathan_Kestenbaum,_Baron_Kestenbaum: 5 sent, primary 14, secondary - | 79s
+[48/58] Robert_Smith,_Baron_Smith_of_Kelvin: 2 sent, primary 4, secondary - | 80s
+[49/58] University_of_Derby: 3 sent, primary 8, secondary - | 81s
+[50/58] 6th Duke of Devonshire: 4 sent, primary 10, secondary - | 83s
+[51/58] A38 road: 4 sent, primary 11, secondary - | 84s
+[52/58] William_Cavendish,_Earl_of_Burlington: 3 sent, primary 7, secondary - | 85s
+[53/58] Wilfrid_Laurier_University: 3 sent, primary 8, secondary - | 86s
+[54/58] Milton,_Ontario: 3 sent, primary 7, secondary - | 87s
+[55/58] SNDT_Women's_University: 5 sent, primary 27, secondary - | 89s
+[56/58] 10+2+3 plan: 3 sent, primary 6, secondary - | 90s
+[57/58] University_of_Jammu: 7 sent, primary 20, secondary - | 94s
+[58/58] Jammu: 3 sent, primary 6, secondary - | 94s
+done: 605 triples (605 primary, 0 secondary), 31 statement graphs; claim triple found 18/33, subject-object connected 27/33 -> results/subset_v1/deepseek-r1_14b/triples
+
+=== results/subset_v1/gemma4_e2b -> results/subset_v1/gemma4_e2b/triples ===
+241 page records, 41 useful; run model=gemma4:e2b, secondary model=gemma4:e2b
+[1/41] Along_Came_Daffy: 1 sent, primary 6, secondary - | 1s
+[2/41] Friz_Freleng: 3 sent, primary 10, secondary - | 2s
+[3/41] Vampire_Circus: 5 sent, primary 15, secondary - | 5s
+[4/41] Robert_Young_(director): 1 sent, primary 2, secondary - | 5s
+[5/41] Valley_of_the_Giants_(film): 1 sent, primary 3, secondary - | 6s
+[6/41] Babbitt (1934 film): 1 sent, primary 3, secondary - | 6s
+[7/41] Leon_Schlesinger: 2 sent, primary 6, secondary - | 7s
+[8/41] Anandamanandamaye: 2 sent, primary 5, secondary - | 7s
+[9/41] Veeram_(2014_film): 2 sent, primary 5, secondary - | 8s
+[10/41] B._Venkatrama_Reddy: 1 sent, primary 2, secondary - | 9s
+[11/41] Davy_Crockett:_King_of_the_Wild_Frontier: 4 sent, primary 12, secondary - | 9s
+[12/41] 20th Century Fox: 6 sent, primary 20, secondary - | 11s
+[13/41] Garfield_Gets_Real: 2 sent, primary 6, secondary - | 11s
+[14/41] A Garfield Christmas: 5 sent, primary 15, secondary - | 12s
+[15/41] Darling_(2007_Indian_film): 1 sent, primary 3, secondary - | 12s
+[16/41] Dark_Victory: 1 sent, primary 2, secondary - | 13s
+[17/41] Eugene_Levy: 2 sent, primary 5, secondary - | 13s
+[18/41] Tracy_Palmer: 8 sent, primary 21, secondary - | 15s
+[19/41] Vincenzo_Di_Nicola: 5 sent, primary 15, secondary - | 17s
+[20/41] A Stranger in the Family: 5 sent, primary 15, secondary - | 18s
+[21/41] Cultural_psychology: 2 sent, primary 7, secondary - | 18s
+[22/41] Jonathan_D._Cohen: 1 sent, primary 3, secondary - | 19s
+[23/41] J._Robert_Oppenheimer: 1 sent, primary 3, secondary - | 19s
+[24/41] Robert_Bell_(Canadian_geologist): 1 sent, primary 2, secondary - | 20s
+[25/41] Lawrence_Alexander_Hardie: 2 sent, primary 7, secondary - | 20s
+[26/41] David_Goodall_(botanist): 1 sent, primary 3, secondary - | 21s
+[27/41] David_Gale: 2 sent, primary 6, secondary - | 22s
+[28/41] George_de_Hevesy: 3 sent, primary 8, secondary - | 23s
+[29/41] Manonmaniam_Sundaranar_University: 1 sent, primary 2, secondary - | 23s
+[30/41] Amrita Vishwa Vidyapeetham: 2 sent, primary 6, secondary - | 24s
+[31/41] Association_of_Commonwealth_Universities: 3 sent, primary 9, secondary - | 25s
+[32/41] Pondicherry_University: 2 sent, primary 7, secondary - | 26s
+[33/41] Jonathan_Kestenbaum,_Baron_Kestenbaum: 3 sent, primary 9, secondary - | 27s
+[34/41] Robert_Smith,_Baron_Smith_of_Kelvin: 2 sent, primary 6, secondary - | 28s
+[35/41] University_of_Derby: 4 sent, primary 10, secondary - | 29s
+[36/41] William_Cavendish,_Earl_of_Burlington: 3 sent, primary 9, secondary - | 30s
+[37/41] Wilfrid_Laurier_University: 5 sent, primary 15, secondary - | 31s
+[38/41] Milton,_Ontario: 4 sent, primary 11, secondary - | 31s
+[39/41] SNDT_Women's_University: 4 sent, primary 19, secondary - | 33s
+[40/41] University_of_Jammu: 3 sent, primary 8, secondary - | 34s
+[41/41] Jammu: 3 sent, primary 10, secondary - | 36s
+done: 331 triples (331 primary, 0 secondary), 31 statement graphs; claim triple found 13/33, subject-object connected 18/33 -> results/subset_v1/gemma4_e2b/triples

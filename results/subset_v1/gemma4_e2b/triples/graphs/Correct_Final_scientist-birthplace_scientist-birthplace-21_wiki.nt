@@ -1,0 +1,7 @@
+<http://dice-research.org/entity/Natal> <http://www.wikidata.org/prop/direct/P17> <http://www.wikidata.org/entity/Q258> .
+<http://www.wikidata.org/entity/Q19976039> <http://www.wikidata.org/prop/direct/P19> <http://www.wikidata.org/entity/Q5468> .
+<http://www.wikidata.org/entity/Q19976039> <http://www.wikidata.org/prop/direct/P27> <http://www.wikidata.org/entity/Q258> .
+<http://www.wikidata.org/entity/Q19976039> <http://www.wikidata.org/prop/direct/P569> "January 13, 1933" .
+<http://www.wikidata.org/entity/Q19976039> <http://www.wikidata.org/prop/direct/P69> <http://www.wikidata.org/entity/Q2021166> .
+<http://www.wikidata.org/entity/Q2021166> <http://www.wikidata.org/prop/direct/P131> <http://www.wikidata.org/entity/Q5468> .
+<http://www.wikidata.org/entity/Q5468> <http://www.wikidata.org/prop/direct/P17> <http://www.wikidata.org/entity/Q258> .

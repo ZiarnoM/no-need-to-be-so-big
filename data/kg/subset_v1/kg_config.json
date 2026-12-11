@@ -1,0 +1,25 @@
+{
+  "manifests": [
+    "experiments/subset_v1/manifest.csv"
+  ],
+  "triples": [
+    "results/subset_v1/deepseek-r1_14b/triples/triples.jsonl",
+    "results/subset_v1/gemma4_e2b/triples/triples.jsonl"
+  ],
+  "seeds": 284,
+  "claim_entities": 65,
+  "shallow_entities": 279,
+  "in_limit": 200,
+  "induced": true,
+  "drop_pair_edges": true,
+  "edges": 77244,
+  "nodes": 37105,
+  "predicates": 479,
+  "claims_in_wikidata": 15,
+  "claims_removed": 20,
+  "unlinked_statements": [],
+  "g_sha256": "d2a0293c77c036b13b032366cdeccdc67d18b60317e1396f7c22602064ffaf27",
+  "sparql_fetched": 347,
+  "sparql_cached": 79,
+  "built_utc": "2026-12-11T14:33:35+00:00"
+}

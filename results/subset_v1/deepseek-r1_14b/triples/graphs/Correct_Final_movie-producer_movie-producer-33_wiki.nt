@@ -1,0 +1,16 @@
+<http://dice-research.org/entity/pacing> <http://www.wikidata.org/prop/direct/P1269> <http://dice-research.org/entity/storyline> .
+<http://dice-research.org/entity/pacing> <http://www.wikidata.org/prop/direct/P361> <http://dice-research.org/entity/storyline> .
+<http://dice-research.org/entity/pacing_and_storyline> <http://www.wikidata.org/prop/direct/P279> <http://dice-research.org/entity/storyline> .
+<http://www.wikidata.org/entity/Q16246629> <http://www.wikidata.org/prop/direct/P136> <http://www.wikidata.org/entity/Q860626> .
+<http://www.wikidata.org/entity/Q16246629> <http://www.wikidata.org/prop/direct/P162> <http://www.wikidata.org/entity/Q7289797> .
+<http://www.wikidata.org/entity/Q16246629> <http://www.wikidata.org/prop/direct/P577> "2004" .
+<http://www.wikidata.org/entity/Q16246629> <http://www.wikidata.org/prop/direct/P57> <http://www.wikidata.org/entity/Q7586467> .
+<http://www.wikidata.org/entity/Q19899094> <http://www.wikidata.org/prop/direct/P571> "5 February 2004" .
+<http://www.wikidata.org/entity/Q19899094> <http://www.wikidata.org/prop/direct/P577> "5 February 2004" .
+<http://www.wikidata.org/entity/Q19899094> <http://www.wikidata.org/prop/direct/P580> "5 February 2004" .
+<http://www.wikidata.org/entity/Q217199> <http://www.wikidata.org/prop/direct/P175> <http://dice-research.org/entity/Koti> .
+<http://www.wikidata.org/entity/Q217199> <http://www.wikidata.org/prop/direct/P86> <http://dice-research.org/entity/Koti> .
+<http://www.wikidata.org/entity/Q4751336> <http://www.wikidata.org/prop/direct/P161> <http://dice-research.org/entity/Akash> .
+<http://www.wikidata.org/entity/Q4751336> <http://www.wikidata.org/prop/direct/P161> <http://www.wikidata.org/entity/Q7289797> .
+<http://www.wikidata.org/entity/Q4751336> <http://www.wikidata.org/prop/direct/P161> <http://www.wikidata.org/entity/Q7586467> .
+<http://www.wikidata.org/entity/Q7530438> <http://www.wikidata.org/prop/direct/P86> <http://dice-research.org/entity/Koti> .

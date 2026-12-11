@@ -1,0 +1,711 @@
+installed models: ['deepseek-r1:14b', 'gemma4:e2b']
+prewarming Wikipedia cache: data/cache/wiki_subset_v1
+prewarming cache for 33 statements -> data/cache/wiki_subset_v1
+[1/33] 8 fetches | elapsed 0s | ETA 0s
+[2/33] 16 fetches | elapsed 0s | ETA 0s
+[3/33] 24 fetches | elapsed 0s | ETA 0s
+[4/33] 32 fetches | elapsed 0s | ETA 0s
+[5/33] 40 fetches | elapsed 0s | ETA 0s
+[6/33] 48 fetches | elapsed 0s | ETA 0s
+[7/33] 56 fetches | elapsed 0s | ETA 0s
+[8/33] 64 fetches | elapsed 0s | ETA 0s
+[9/33] 72 fetches | elapsed 0s | ETA 0s
+[10/33] 80 fetches | elapsed 0s | ETA 0s
+[11/33] 88 fetches | elapsed 0s | ETA 0s
+[12/33] 96 fetches | elapsed 0s | ETA 0s
+[13/33] 104 fetches | elapsed 0s | ETA 0s
+[14/33] 112 fetches | elapsed 0s | ETA 0s
+[15/33] 120 fetches | elapsed 0s | ETA 0s
+[16/33] 128 fetches | elapsed 0s | ETA 0s
+[17/33] 136 fetches | elapsed 0s | ETA 0s
+[18/33] 144 fetches | elapsed 0s | ETA 0s
+[19/33] 152 fetches | elapsed 0s | ETA 0s
+[20/33] 160 fetches | elapsed 0s | ETA 0s
+[21/33] 168 fetches | elapsed 0s | ETA 0s
+[22/33] 176 fetches | elapsed 0s | ETA 0s
+[23/33] 184 fetches | elapsed 0s | ETA 0s
+[24/33] 192 fetches | elapsed 0s | ETA 0s
+[25/33] 200 fetches | elapsed 0s | ETA 0s
+[26/33] 208 fetches | elapsed 0s | ETA 0s
+[27/33] 216 fetches | elapsed 0s | ETA 0s
+[28/33] 224 fetches | elapsed 0s | ETA 0s
+[29/33] 232 fetches | elapsed 0s | ETA 0s
+[30/33] 240 fetches | elapsed 0s | ETA 0s
+[31/33] 248 fetches | elapsed 0s | ETA 0s
+[32/33] 256 fetches | elapsed 0s | ETA 0s
+[33/33] 264 fetches | elapsed 0s | ETA 0s
+prewarm done: 264 fetches in 0s, cache=data/cache/wiki_subset_v1
+
+=== deepseek-r1:14b -> results/subset_v1/deepseek-r1_14b ===
+33 true statements, model=deepseek-r1:14b, max_links=3
+[1/33] Along_Came_Daffy --- Friz_Freleng (director)
+  LLM: Along_Came_Daffy [entity]
+loading Maverick on cuda:0
+sapienzanlp/maverick-mes-ontonotes loading
+/workspace/no-need-to-be-so-big/.venv/lib/python3.10/site-packages/huggingface_hub/file_download.py:949: FutureWarning: `resume_download` is deprecated and will be removed in version 1.0.0. Downloads always resume when possible. If you want to force a new download, use `force_download=True`.
+  warnings.warn(
+/workspace/no-need-to-be-so-big/.venv/lib/python3.10/site-packages/transformers/convert_slow_tokenizer.py:560: UserWarning: The sentencepiece tokenizer that you are converting to a fast tokenizer uses the byte fallback option which is not implemented in the fast tokenizers. In practice this means that the fast version of the tokenizer can produce unknown tokens whereas the sentencepiece version would have converted these unknown tokens into a sequence of byte tokens matching the original piece of text.
+  warnings.warn(
+  LLM: (Blooper) Bunny [linked]
+  LLM: 14 Carrot Rabbit [linked]
+  LLM: A-Haunting We Will Go (1966 film) [linked]
+  LLM: Friz_Freleng [entity]
+  skip (duplicate content): 14 Carrot Rabbit
+  LLM: 1982 animators' strike [linked]
+  LLM: A Bird in a Bonnet [linked]
+  progress: 1/33 statements (3%) | elapsed 59s | ETA 31m 37s
+[2/33] American_Wedding --- Eugene_Levy (cast member)
+  LLM: American_Wedding [entity]
+  LLM: Adam Herz [linked]
+  LLM: All-American Rejects [linked]
+  LLM: AllMusic [linked]
+  LLM: Eugene_Levy [entity]
+  LLM: (Everything I Do) I Do It for You [linked]
+  LLM: (I'm Gonna) Love Me Again [linked]
+  LLM: 76th Primetime Emmy Awards [linked]
+  progress: 2/33 statements (6%) | elapsed 1m 25s | ETA 22m 11s
+[3/33] Anandamanandamaye --- Ramoji_Rao (producer)
+  LLM: Anandamanandamaye [entity]
+  LLM: Aagadu [linked]
+  LLM: Ajayan Vincent [linked]
+  LLM: Amanchi Venkata Subrahmanyam [linked]
+  LLM: Ramoji_Rao [entity]
+  LLM: 56th Filmfare Awards South [linked]
+  LLM: 57th Filmfare Awards South [linked]
+  LLM: 58th Filmfare Awards South [linked]
+  progress: 3/33 statements (9%) | elapsed 1m 57s | ETA 19m 36s
+[4/33] At_the_Earth's_Core_(film) --- American_International_Pictures (production company)
+  LLM: At_the_Earth's_Core_(film) [entity]
+  LLM: AFI Catalog of Feature Films [linked]
+  LLM: A Boyfriend for Christmas [linked]
+  LLM: A Touch of Love (1969 film) [linked]
+  LLM: American_International_Pictures [entity]
+  LLM: 20th Century Family [linked]
+  LLM: 20th Century Fox [linked]
+  skip (duplicate content): 20th Century Studios
+  progress: 4/33 statements (12%) | elapsed 2m 30s | ETA 18m 10s
+[5/33] Bosko's_Knight-Mare --- Leon_Schlesinger (producer)
+  LLM: Bosko's_Knight-Mare [entity]
+  LLM: A Great Big Bunch of You [linked]
+  LLM: A Rainy Day (1940 film) [linked]
+  LLM: Abdul the Bulbul-Ameer [linked]
+  LLM: Leon_Schlesinger [entity]
+  LLM: A Political Cartoon [linked]
+  LLM: Academy Awards [linked]
+  LLM: Acme Corporation [linked]
+  progress: 5/33 statements (15%) | elapsed 3m 06s | ETA 17m 27s
+[6/33] Dark_Victory --- Ronald_Reagan (cast member)
+  LLM: Dark_Victory [entity]
+  LLM: 'Til We Meet Again [linked]
+  LLM: AFI's 100 Years...100 Cheers [linked]
+  LLM: AFI's 100 Years...100 Passions [linked]
+  LLM: Ronald_Reagan [entity]
+  LLM: 12-3 incident [linked]
+  LLM: 14 July Revolution [linked]
+  LLM: 15 August 1975 Bangladeshi coup d'état [linked]
+  progress: 6/33 statements (18%) | elapsed 3m 49s | ETA 17m 10s
+[7/33] Darling_(2007_Indian_film) --- Fardeen_Khan (cast member)
+  LLM: Darling_(2007_Indian_film) [entity]
+  LLM: 12 'O' Clock (film) [linked]
+  LLM: 365 Days (2015 film) [linked]
+  LLM: A Day in the Life of Lakshmi Manchu's Feet [linked]
+  LLM: Fardeen_Khan [entity]
+  skip (no Wikipedia content): 25th IIFA Awards
+  LLM: 44th Filmfare Awards [linked]
+  LLM: Aamir Khan [linked]
+  progress: 7/33 statements (21%) | elapsed 4m 17s | ETA 15m 57s
+[8/33] David_Gale --- California (place of death)
+  LLM: David_Gale [entity]
+  LLM: Abraham Charnes [linked]
+  LLM: Adrian Lewis (mathematician) [linked]
+  LLM: Alan J. Hoffman [linked]
+  LLM: California [entity]
+  LLM: 'Aziziya [linked]
+  LLM: 110th U.S. Congress [linked]
+  LLM: 1850 United States census [linked]
+  progress: 8/33 statements (24%) | elapsed 4m 58s | ETA 15m 33s
+[9/33] David_Goodall_(botanist) --- Liestal (place of death)
+  LLM: David_Goodall_(botanist) [entity]
+  LLM: 2016 Australia Day Honours [linked]
+  LLM: ABC News Online [linked]
+  LLM: Agronomy [linked]
+  LLM: Liestal [entity]
+  LLM: 1984 Winter Olympics [linked]
+  LLM: 2007 Swiss federal election [linked]
+  LLM: 2012 Summer Olympics [linked]
+  progress: 9/33 statements (27%) | elapsed 5m 42s | ETA 15m 13s
+[10/33] David_Gries --- Taylor_Booth_(mathematician) (award received)
+  LLM: David_Gries [entity]
+  LLM: ACM SIGSOFT Software Engineering Notes [linked]
+  LLM: ALCOR [linked]
+  LLM: ALGO [linked]
+  LLM: Taylor_Booth_(mathematician) [entity]
+  LLM: American Society for Engineering Education [linked]
+  LLM: Automata theory [linked]
+  LLM: CSAB (professional organization) [linked]
+  progress: 10/33 statements (30%) | elapsed 6m 13s | ETA 14m 17s
+[11/33] Davy_Crockett:_King_of_the_Wild_Frontier --- Walt_Disney_Pictures (production company)
+  LLM: Davy_Crockett:_King_of_the_Wild_Frontier [entity]
+  LLM: Adventure film [linked]
+  LLM: Alamo: The Price of Freedom [linked]
+  LLM: Alamo Cenotaph [linked]
+  LLM: Walt_Disney_Pictures [entity]
+  LLM: 2010 in film [linked]
+  LLM: 20th Century Animation [linked]
+  skip (duplicate content): 20th Century Family
+  progress: 11/33 statements (33%) | elapsed 6m 47s | ETA 13m 35s
+[12/33] Garfield_Gets_Real --- Davis_Entertainment (production company)
+  LLM: Garfield_Gets_Real [entity]
+  LLM: 20th Century Fox Home Entertainment [linked]
+  LLM: A Garfield Christmas [linked]
+  skip (duplicate content): Adventure film
+  LLM: Davis_Entertainment [entity]
+  LLM: 1987 in film [linked]
+  LLM: 1993 in film [linked]
+  LLM: 1995 in film [linked]
+  progress: 12/33 statements (36%) | elapsed 7m 20s | ETA 12m 50s
+[13/33] George_de_Hevesy --- Freiburg_im_Breisgau (place of death)
+  LLM: George_de_Hevesy [entity]
+  LLM: 10444 de Hevesy [linked]
+  LLM: 1943 Nobel Prize in Literature [linked]
+  LLM: Aaron Ciechanover [linked]
+  LLM: Freiburg_im_Breisgau [entity]
+  LLM: 1. Damen-Basketball-Bundesliga [linked]
+  LLM: 1907 German football championship [linked]
+  LLM: 1992 Summer Olympics [linked]
+  progress: 13/33 statements (39%) | elapsed 7m 57s | ETA 12m 14s
+[14/33] J._Robert_Oppenheimer --- Enrico_Fermi_Award (award received)
+  LLM: J._Robert_Oppenheimer [entity]
+  LLM: 1934 West Coast waterfront strike [linked]
+  LLM: 1936 United States presidential election [linked]
+  LLM: 200th Coast Artillery (United States) [linked]
+  LLM: Enrico_Fermi_Award [entity]
+  LLM: Alexander Hollaender [linked]
+  LLM: Allen J. Bard [linked]
+  LLM: Alvin M. Weinberg [linked]
+  progress: 14/33 statements (42%) | elapsed 8m 44s | ETA 11m 52s
+[15/33] Jonathan_D._Cohen --- APA_Award_for_Distinguished_Scientific_Contributions_to_Psychology (award received)
+  LLM: Jonathan_D._Cohen [entity]
+  LLM: APA Award for Distinguished Scientific Contributions to Psychology [linked]
+  LLM: American Association for the Advancement of Science [linked]
+  LLM: Association for Psychological Science [linked]
+  skip (duplicate content): APA_Award_for_Distinguished_Scientific_Contributions_to_Psychology
+  progress: 15/33 statements (45%) | elapsed 9m 00s | ETA 10m 48s
+[16/33] Lawrence_Alexander_Hardie --- KwaZulu-Natal (place of birth)
+  LLM: Lawrence_Alexander_Hardie [entity]
+  LLM: Assistant professor [linked]
+  LLM: Baltimore Sun [linked]
+  LLM: Bibcode (identifier) [linked]
+  LLM: KwaZulu-Natal [entity]
+  LLM: 2004 South African general election [linked]
+  LLM: 2011 South African census [linked]
+  LLM: 2022 South African census [linked]
+  progress: 16/33 statements (48%) | elapsed 9m 33s | ETA 10m 09s
+[17/33] Manonmaniam_Sundaranar_University --- University_Grants_Commission_(India) (affiliation)
+  LLM: Manonmaniam_Sundaranar_University [entity]
+  LLM: AMET University [linked]
+  LLM: Alwarkurichi [linked]
+  LLM: Amrita Vishwa Vidyapeetham [linked]
+  LLM: University_Grants_Commission_(India) [entity]
+  LLM: Abul Kalam Azad [linked]
+  LLM: Administrative Reforms Commission [linked]
+  LLM: Affiliated college [linked]
+  progress: 17/33 statements (52%) | elapsed 10m 09s | ETA 9m 34s
+[18/33] Michael_Cole_(psychologist) --- Cultural_psychology (is the study of)
+  LLM: Michael_Cole_(psychologist) [entity]
+  LLM: APA Award for Distinguished Contributions to the International Advancement of Psychology [linked]
+  LLM: American Academy of Arts and Sciences [linked]
+  LLM: Cross-cultural psychology [linked]
+  LLM: Cultural_psychology [entity]
+  LLM: Abnormal psychology [linked]
+  LLM: Abraham Maslow [linked]
+  LLM: Acculturation [linked]
+  progress: 18/33 statements (55%) | elapsed 10m 52s | ETA 9m 03s
+[19/33] Pondicherry_University --- University_Grants_Commission_(India) (affiliation)
+  LLM: Pondicherry_University [entity]
+  LLM: '96 (film) [linked]
+  LLM: AICTE [linked]
+  LLM: Aligarh Muslim University [linked]
+  skip (duplicate content): University_Grants_Commission_(India)
+  progress: 19/33 statements (58%) | elapsed 11m 18s | ETA 8m 20s
+[20/33] Robert_Bell_(Canadian_geologist) --- Toronto (place of birth)
+  LLM: Robert_Bell_(Canadian_geologist) [entity]
+  LLM: American Geographical Society [linked]
+  LLM: Andrew Bell (minister) [linked]
+  LLM: Arctic [linked]
+  LLM: Toronto [entity]
+  LLM: 1918 Toronto anti-Greek riot [linked]
+  LLM: 1936 North American heat wave [linked]
+  LLM: 1951 Pan American Games [linked]
+  progress: 20/33 statements (61%) | elapsed 12m 01s | ETA 7m 49s
+[21/33] SNDT_Women's_University --- Mumbai (located in the administrative territorial entity)
+  LLM: SNDT_Women's_University [entity]
+  LLM: 1993 Bombay bombings [linked]
+  LLM: 2008 Mumbai attacks [linked]
+  LLM: Administrative divisions of Mumbai [linked]
+  LLM: Mumbai [entity]
+  LLM: 1,000,000,000 [linked]
+  LLM: 1,000,000,000,000 [linked]
+  LLM: 10+2+3 plan [linked]
+  progress: 21/33 statements (64%) | elapsed 12m 59s | ETA 7m 25s
+[22/33] Sergi_Jikia --- Martvili_Municipality (place of birth)
+  LLM: Sergi_Jikia [entity]
+  LLM: Democratic Republic of Georgia [linked]
+  LLM: Evliya Çelebi [linked]
+  LLM: Georgia (country) [linked]
+  LLM: Martvili_Municipality [entity]
+  LLM: 2021 Georgian local elections [linked]
+  LLM: Abasha Municipality [linked]
+  LLM: Abkhazia [linked]
+  progress: 22/33 statements (67%) | elapsed 13m 48s | ETA 6m 54s
+[23/33] Tracy_Palmer --- Molecular_biology (is the study of)
+  LLM: Tracy_Palmer [entity]
+  LLM: Academy of Medical Sciences (United Kingdom) [linked]
+  LLM: Adi Shamir [linked]
+  LLM: Albrecht Hofmann [linked]
+  LLM: Molecular_biology [entity]
+  LLM: Abiogenesis [linked]
+  LLM: Acarology [linked]
+  LLM: Actinide chemistry [linked]
+  progress: 23/33 statements (70%) | elapsed 14m 26s | ETA 6m 16s
+[24/33] University_of_Derby --- William_Cavendish,_Earl_of_Burlington (head of government)
+  LLM: University_of_Derby [entity]
+  LLM: 2010 United Kingdom student protests [linked]
+  LLM: 6th Duke of Devonshire [linked]
+  LLM: A38 road [linked]
+  LLM: William_Cavendish,_Earl_of_Burlington [entity]
+  LLM: Alastair Gordon, Earl of Aboyne [linked]
+  skip (no Wikipedia content): Alexander Cholmondeley, Earl of Rocksavage
+  skip (no Wikipedia content): Alexander Conyngham, Earl of Mount Charles
+  progress: 24/33 statements (73%) | elapsed 15m 02s | ETA 5m 38s
+[25/33] University_of_Jammu --- Jammu (located in the administrative territorial entity)
+  LLM: University_of_Jammu [entity]
+  LLM: 2002 Jammu and Kashmir Legislative Assembly election [linked]
+  LLM: 2008 Jammu and Kashmir Legislative Assembly election [linked]
+  LLM: 2014 Jammu and Kashmir Legislative Assembly election [linked]
+  LLM: Jammu [entity]
+  LLM: 1941 Census of India [linked]
+  LLM: 1947 Indo-Pakistani War [linked]
+  LLM: 1947 Jammu massacres [linked]
+  progress: 25/33 statements (76%) | elapsed 15m 43s | ETA 5m 01s
+[26/33] University_of_Plymouth --- Jonathan_Kestenbaum,_Baron_Kestenbaum (head of government)
+  LLM: University_of_Plymouth [entity]
+  skip (duplicate content): 2010 United Kingdom student protests
+  LLM: 3D modeling [linked]
+  LLM: Abertay University [linked]
+  LLM: Jonathan_Kestenbaum,_Baron_Kestenbaum [entity]
+  LLM: Apax Partners [linked]
+  LLM: Bnei Akiva [linked]
+  LLM: Britain Israel Communications and Research Centre [linked]
+  progress: 26/33 statements (79%) | elapsed 16m 14s | ETA 4m 22s
+[27/33] University_of_Sheffield --- Association_of_Commonwealth_Universities (affiliation)
+  LLM: University_of_Sheffield [entity]
+  skip (duplicate content): 2010 United Kingdom student protests
+  LLM: 2022-2023 University of Sheffield protests [linked]
+  skip (duplicate content): 2022–2023 University of Sheffield protests
+  LLM: Association_of_Commonwealth_Universities [entity]
+  LLM: 4EU+ Alliance [linked]
+  LLM: Academy of Scientific and Innovative Research [linked]
+  LLM: Acharya Nagarjuna University [linked]
+  progress: 27/33 statements (82%) | elapsed 16m 40s | ETA 3m 42s
+[28/33] University_of_Strathclyde --- Robert_Smith,_Baron_Smith_of_Kelvin (head of government)
+  LLM: University_of_Strathclyde [entity]
+  skip (duplicate content): 2010 United Kingdom student protests
+  LLM: A-level (United Kingdom) [linked]
+  LLM: Aalborg University [linked]
+  LLM: Robert_Smith,_Baron_Smith_of_Kelvin [entity]
+  LLM: 2014 New Year Honours [linked]
+  LLM: 2014 Scottish independence referendum [linked]
+  LLM: 3i [linked]
+  progress: 28/33 statements (85%) | elapsed 17m 37s | ETA 3m 08s
+[29/33] Valley_of_the_Giants_(film) --- William_Keighley (director)
+  LLM: Valley_of_the_Giants_(film) [entity]
+  skip (duplicate content): AFI Catalog of Feature Films
+  LLM: Addison Richards [linked]
+  LLM: Adolph Deutsch [linked]
+  LLM: William_Keighley [entity]
+  LLM: Babbitt (1934 film) [linked]
+  LLM: Big Hearted Herbert [linked]
+  LLM: Broadway theatre [linked]
+  progress: 29/33 statements (88%) | elapsed 18m 08s | ETA 2m 30s
+[30/33] Vampire_Circus --- Robert_Young_(director) (director)
+  LLM: Vampire_Circus [entity]
+  skip (duplicate content): 20th Century Fox
+  LLM: Adrienne Corri [linked]
+  LLM: AllRovi [linked]
+  LLM: Robert_Young_(director) [entity]
+  LLM: A Fish Called Wanda [linked]
+  LLM: BAFTA [linked]
+  LLM: Bergerac (TV series) [linked]
+  progress: 30/33 statements (91%) | elapsed 18m 49s | ETA 1m 52s
+[31/33] Veeram_(2014_film) --- B._Venkatrama_Reddy (producer)
+  LLM: Veeram_(2014_film) [entity]
+  LLM: 1 (2014 film) [linked]
+  LLM: 62nd Filmfare Awards South [linked]
+  LLM: 9th Vijay Awards [linked]
+  LLM: B._Venkatrama_Reddy [entity]
+  LLM: Andhra Pradesh (magazine) [linked]
+  LLM: B. Nagi Reddy [linked]
+  LLM: Bairavaa [linked]
+  progress: 31/33 statements (94%) | elapsed 19m 25s | ETA 1m 15s
+[32/33] Vincenzo_Di_Nicola --- Clinical_psychology (is the study of)
+  LLM: Vincenzo_Di_Nicola [entity]
+  LLM: A Stranger in the Family [linked]
+  LLM: Addiction medicine [linked]
+  LLM: Alain Badiou [linked]
+  LLM: Clinical_psychology [entity]
+  LLM: 2021 Facebook leak [linked]
+  skip (duplicate content): Abnormal psychology
+  skip (duplicate content): Abraham Maslow
+  progress: 32/33 statements (97%) | elapsed 20m 02s | ETA 37s
+[33/33] Wilfrid_Laurier_University --- Milton,_Ontario (located in the administrative territorial entity)
+  LLM: Wilfrid_Laurier_University [entity]
+  LLM: Acadia University [linked]
+  LLM: Alberta University of the Arts [linked]
+  LLM: Algoma University [linked]
+  LLM: Milton,_Ontario [entity]
+  LLM: 2014 Canadian Soccer League season [linked]
+  LLM: 2015 Pan American Games [linked]
+  LLM: 2016 Rio Olympics [linked]
+  progress: 33/33 statements (100%) | elapsed 20m 41s | ETA 0s
+done: 33 statements in 20m 41s
+
+=== gemma4:e2b -> results/subset_v1/gemma4_e2b ===
+33 true statements, model=gemma4:e2b, max_links=3
+[1/33] Along_Came_Daffy --- Friz_Freleng (director)
+  LLM: Along_Came_Daffy [entity]
+loading Maverick on cuda:0
+sapienzanlp/maverick-mes-ontonotes loading
+/workspace/no-need-to-be-so-big/.venv/lib/python3.10/site-packages/huggingface_hub/file_download.py:949: FutureWarning: `resume_download` is deprecated and will be removed in version 1.0.0. Downloads always resume when possible. If you want to force a new download, use `force_download=True`.
+  warnings.warn(
+/workspace/no-need-to-be-so-big/.venv/lib/python3.10/site-packages/transformers/convert_slow_tokenizer.py:560: UserWarning: The sentencepiece tokenizer that you are converting to a fast tokenizer uses the byte fallback option which is not implemented in the fast tokenizers. In practice this means that the fast version of the tokenizer can produce unknown tokens whereas the sentencepiece version would have converted these unknown tokens into a sequence of byte tokens matching the original piece of text.
+  warnings.warn(
+  LLM: (Blooper) Bunny [linked]
+  LLM: 14 Carrot Rabbit [linked]
+  LLM: A-Haunting We Will Go (1966 film) [linked]
+  LLM: Friz_Freleng [entity]
+  skip (duplicate content): 14 Carrot Rabbit
+  LLM: 1982 animators' strike [linked]
+  LLM: A Bird in a Bonnet [linked]
+  progress: 1/33 statements (3%) | elapsed 31s | ETA 16m 55s
+[2/33] American_Wedding --- Eugene_Levy (cast member)
+  LLM: American_Wedding [entity]
+  LLM: Adam Herz [linked]
+  LLM: All-American Rejects [linked]
+  LLM: AllMusic [linked]
+  LLM: Eugene_Levy [entity]
+  LLM: (Everything I Do) I Do It for You [linked]
+  LLM: (I'm Gonna) Love Me Again [linked]
+  LLM: 76th Primetime Emmy Awards [linked]
+  progress: 2/33 statements (6%) | elapsed 42s | ETA 11m 03s
+[3/33] Anandamanandamaye --- Ramoji_Rao (producer)
+  LLM: Anandamanandamaye [entity]
+  LLM: Aagadu [linked]
+  LLM: Ajayan Vincent [linked]
+  LLM: Amanchi Venkata Subrahmanyam [linked]
+  LLM: Ramoji_Rao [entity]
+  LLM: 56th Filmfare Awards South [linked]
+  LLM: 57th Filmfare Awards South [linked]
+  LLM: 58th Filmfare Awards South [linked]
+  progress: 3/33 statements (9%) | elapsed 50s | ETA 8m 28s
+[4/33] At_the_Earth's_Core_(film) --- American_International_Pictures (production company)
+  LLM: At_the_Earth's_Core_(film) [entity]
+  LLM: AFI Catalog of Feature Films [linked]
+  LLM: A Boyfriend for Christmas [linked]
+  LLM: A Touch of Love (1969 film) [linked]
+  LLM: American_International_Pictures [entity]
+  LLM: 20th Century Family [linked]
+  LLM: 20th Century Fox [linked]
+  skip (duplicate content): 20th Century Studios
+  progress: 4/33 statements (12%) | elapsed 1m 03s | ETA 7m 39s
+[5/33] Bosko's_Knight-Mare --- Leon_Schlesinger (producer)
+  LLM: Bosko's_Knight-Mare [entity]
+  LLM: A Great Big Bunch of You [linked]
+  LLM: A Rainy Day (1940 film) [linked]
+  LLM: Abdul the Bulbul-Ameer [linked]
+  LLM: Leon_Schlesinger [entity]
+  LLM: A Political Cartoon [linked]
+  LLM: Academy Awards [linked]
+  LLM: Acme Corporation [linked]
+  progress: 5/33 statements (15%) | elapsed 1m 13s | ETA 6m 51s
+[6/33] Dark_Victory --- Ronald_Reagan (cast member)
+  LLM: Dark_Victory [entity]
+  LLM: 'Til We Meet Again [linked]
+  LLM: AFI's 100 Years...100 Cheers [linked]
+  LLM: AFI's 100 Years...100 Passions [linked]
+  LLM: Ronald_Reagan [entity]
+  LLM: 12-3 incident [linked]
+  LLM: 14 July Revolution [linked]
+  LLM: 15 August 1975 Bangladeshi coup d'état [linked]
+  progress: 6/33 statements (18%) | elapsed 1m 24s | ETA 6m 19s
+[7/33] Darling_(2007_Indian_film) --- Fardeen_Khan (cast member)
+  LLM: Darling_(2007_Indian_film) [entity]
+  LLM: 12 'O' Clock (film) [linked]
+  LLM: 365 Days (2015 film) [linked]
+  LLM: A Day in the Life of Lakshmi Manchu's Feet [linked]
+  LLM: Fardeen_Khan [entity]
+  skip (no Wikipedia content): 25th IIFA Awards
+  LLM: 44th Filmfare Awards [linked]
+  LLM: Aamir Khan [linked]
+  progress: 7/33 statements (21%) | elapsed 1m 33s | ETA 5m 46s
+[8/33] David_Gale --- California (place of death)
+  LLM: David_Gale [entity]
+  LLM: Abraham Charnes [linked]
+  LLM: Adrian Lewis (mathematician) [linked]
+  LLM: Alan J. Hoffman [linked]
+  LLM: California [entity]
+  LLM: 'Aziziya [linked]
+  LLM: 110th U.S. Congress [linked]
+  LLM: 1850 United States census [linked]
+  progress: 8/33 statements (24%) | elapsed 1m 44s | ETA 5m 27s
+[9/33] David_Goodall_(botanist) --- Liestal (place of death)
+  LLM: David_Goodall_(botanist) [entity]
+  LLM: 2016 Australia Day Honours [linked]
+  LLM: ABC News Online [linked]
+  LLM: Agronomy [linked]
+  LLM: Liestal [entity]
+  LLM: 1984 Winter Olympics [linked]
+  LLM: 2007 Swiss federal election [linked]
+  LLM: 2012 Summer Olympics [linked]
+  progress: 9/33 statements (27%) | elapsed 1m 55s | ETA 5m 07s
+[10/33] David_Gries --- Taylor_Booth_(mathematician) (award received)
+  LLM: David_Gries [entity]
+  LLM: ACM SIGSOFT Software Engineering Notes [linked]
+  LLM: ALCOR [linked]
+  LLM: ALGO [linked]
+  LLM: Taylor_Booth_(mathematician) [entity]
+  LLM: American Society for Engineering Education [linked]
+  LLM: Automata theory [linked]
+  LLM: CSAB (professional organization) [linked]
+  progress: 10/33 statements (30%) | elapsed 2m 03s | ETA 4m 45s
+[11/33] Davy_Crockett:_King_of_the_Wild_Frontier --- Walt_Disney_Pictures (production company)
+  LLM: Davy_Crockett:_King_of_the_Wild_Frontier [entity]
+  LLM: Adventure film [linked]
+  LLM: Alamo: The Price of Freedom [linked]
+  LLM: Alamo Cenotaph [linked]
+  LLM: Walt_Disney_Pictures [entity]
+  LLM: 2010 in film [linked]
+  LLM: 20th Century Animation [linked]
+  skip (duplicate content): 20th Century Family
+  progress: 11/33 statements (33%) | elapsed 2m 12s | ETA 4m 25s
+[12/33] Garfield_Gets_Real --- Davis_Entertainment (production company)
+  LLM: Garfield_Gets_Real [entity]
+  LLM: 20th Century Fox Home Entertainment [linked]
+  LLM: A Garfield Christmas [linked]
+  skip (duplicate content): Adventure film
+  LLM: Davis_Entertainment [entity]
+  LLM: 1987 in film [linked]
+  LLM: 1993 in film [linked]
+  LLM: 1995 in film [linked]
+  progress: 12/33 statements (36%) | elapsed 2m 21s | ETA 4m 08s
+[13/33] George_de_Hevesy --- Freiburg_im_Breisgau (place of death)
+  LLM: George_de_Hevesy [entity]
+  LLM: 10444 de Hevesy [linked]
+  LLM: 1943 Nobel Prize in Literature [linked]
+  LLM: Aaron Ciechanover [linked]
+  LLM: Freiburg_im_Breisgau [entity]
+  LLM: 1. Damen-Basketball-Bundesliga [linked]
+  LLM: 1907 German football championship [linked]
+  LLM: 1992 Summer Olympics [linked]
+  progress: 13/33 statements (39%) | elapsed 2m 30s | ETA 3m 51s
+[14/33] J._Robert_Oppenheimer --- Enrico_Fermi_Award (award received)
+  LLM: J._Robert_Oppenheimer [entity]
+  LLM: 1934 West Coast waterfront strike [linked]
+  LLM: 1936 United States presidential election [linked]
+  LLM: 200th Coast Artillery (United States) [linked]
+  LLM: Enrico_Fermi_Award [entity]
+  LLM: Alexander Hollaender [linked]
+  LLM: Allen J. Bard [linked]
+  LLM: Alvin M. Weinberg [linked]
+  progress: 14/33 statements (42%) | elapsed 2m 42s | ETA 3m 40s
+[15/33] Jonathan_D._Cohen --- APA_Award_for_Distinguished_Scientific_Contributions_to_Psychology (award received)
+  LLM: Jonathan_D._Cohen [entity]
+  LLM: APA Award for Distinguished Scientific Contributions to Psychology [linked]
+  LLM: American Association for the Advancement of Science [linked]
+  LLM: Association for Psychological Science [linked]
+  skip (duplicate content): APA_Award_for_Distinguished_Scientific_Contributions_to_Psychology
+  progress: 15/33 statements (45%) | elapsed 2m 46s | ETA 3m 20s
+[16/33] Lawrence_Alexander_Hardie --- KwaZulu-Natal (place of birth)
+  LLM: Lawrence_Alexander_Hardie [entity]
+  LLM: Assistant professor [linked]
+  LLM: Baltimore Sun [linked]
+  LLM: Bibcode (identifier) [linked]
+  LLM: KwaZulu-Natal [entity]
+  LLM: 2004 South African general election [linked]
+  LLM: 2011 South African census [linked]
+  LLM: 2022 South African census [linked]
+  progress: 16/33 statements (48%) | elapsed 2m 56s | ETA 3m 07s
+[17/33] Manonmaniam_Sundaranar_University --- University_Grants_Commission_(India) (affiliation)
+  LLM: Manonmaniam_Sundaranar_University [entity]
+  LLM: AMET University [linked]
+  LLM: Alwarkurichi [linked]
+  LLM: Amrita Vishwa Vidyapeetham [linked]
+  LLM: University_Grants_Commission_(India) [entity]
+  LLM: Abul Kalam Azad [linked]
+  LLM: Administrative Reforms Commission [linked]
+  LLM: Affiliated college [linked]
+  progress: 17/33 statements (52%) | elapsed 3m 06s | ETA 2m 55s
+[18/33] Michael_Cole_(psychologist) --- Cultural_psychology (is the study of)
+  LLM: Michael_Cole_(psychologist) [entity]
+  LLM: APA Award for Distinguished Contributions to the International Advancement of Psychology [linked]
+  LLM: American Academy of Arts and Sciences [linked]
+  LLM: Cross-cultural psychology [linked]
+  LLM: Cultural_psychology [entity]
+  LLM: Abnormal psychology [linked]
+  LLM: Abraham Maslow [linked]
+  LLM: Acculturation [linked]
+  progress: 18/33 statements (55%) | elapsed 3m 17s | ETA 2m 44s
+[19/33] Pondicherry_University --- University_Grants_Commission_(India) (affiliation)
+  LLM: Pondicherry_University [entity]
+  LLM: '96 (film) [linked]
+  LLM: AICTE [linked]
+  LLM: Aligarh Muslim University [linked]
+  skip (duplicate content): University_Grants_Commission_(India)
+  progress: 19/33 statements (58%) | elapsed 3m 23s | ETA 2m 29s
+[20/33] Robert_Bell_(Canadian_geologist) --- Toronto (place of birth)
+  LLM: Robert_Bell_(Canadian_geologist) [entity]
+  LLM: American Geographical Society [linked]
+  LLM: Andrew Bell (minister) [linked]
+  LLM: Arctic [linked]
+  LLM: Toronto [entity]
+  LLM: 1918 Toronto anti-Greek riot [linked]
+  LLM: 1936 North American heat wave [linked]
+  LLM: 1951 Pan American Games [linked]
+  progress: 20/33 statements (61%) | elapsed 3m 34s | ETA 2m 19s
+[21/33] SNDT_Women's_University --- Mumbai (located in the administrative territorial entity)
+  LLM: SNDT_Women's_University [entity]
+  LLM: 1993 Bombay bombings [linked]
+  LLM: 2008 Mumbai attacks [linked]
+  LLM: Administrative divisions of Mumbai [linked]
+  LLM: Mumbai [entity]
+  LLM: 1,000,000,000 [linked]
+  LLM: 1,000,000,000,000 [linked]
+  LLM: 10+2+3 plan [linked]
+  progress: 21/33 statements (64%) | elapsed 3m 48s | ETA 2m 10s
+[22/33] Sergi_Jikia --- Martvili_Municipality (place of birth)
+  LLM: Sergi_Jikia [entity]
+  LLM: Democratic Republic of Georgia [linked]
+  LLM: Evliya Çelebi [linked]
+  LLM: Georgia (country) [linked]
+  LLM: Martvili_Municipality [entity]
+  LLM: 2021 Georgian local elections [linked]
+  LLM: Abasha Municipality [linked]
+  LLM: Abkhazia [linked]
+  progress: 22/33 statements (67%) | elapsed 4m 00s | ETA 2m 00s
+[23/33] Tracy_Palmer --- Molecular_biology (is the study of)
+  LLM: Tracy_Palmer [entity]
+  LLM: Academy of Medical Sciences (United Kingdom) [linked]
+  LLM: Adi Shamir [linked]
+  LLM: Albrecht Hofmann [linked]
+  LLM: Molecular_biology [entity]
+  LLM: Abiogenesis [linked]
+  LLM: Acarology [linked]
+  LLM: Actinide chemistry [linked]
+  progress: 23/33 statements (70%) | elapsed 4m 09s | ETA 1m 48s
+[24/33] University_of_Derby --- William_Cavendish,_Earl_of_Burlington (head of government)
+  LLM: University_of_Derby [entity]
+  LLM: 2010 United Kingdom student protests [linked]
+  LLM: 6th Duke of Devonshire [linked]
+  LLM: A38 road [linked]
+  LLM: William_Cavendish,_Earl_of_Burlington [entity]
+  LLM: Alastair Gordon, Earl of Aboyne [linked]
+  skip (no Wikipedia content): Alexander Cholmondeley, Earl of Rocksavage
+  skip (no Wikipedia content): Alexander Conyngham, Earl of Mount Charles
+  progress: 24/33 statements (73%) | elapsed 4m 19s | ETA 1m 37s
+[25/33] University_of_Jammu --- Jammu (located in the administrative territorial entity)
+  LLM: University_of_Jammu [entity]
+  LLM: 2002 Jammu and Kashmir Legislative Assembly election [linked]
+  LLM: 2008 Jammu and Kashmir Legislative Assembly election [linked]
+  LLM: 2014 Jammu and Kashmir Legislative Assembly election [linked]
+  LLM: Jammu [entity]
+  LLM: 1941 Census of India [linked]
+  LLM: 1947 Indo-Pakistani War [linked]
+  LLM: 1947 Jammu massacres [linked]
+  progress: 25/33 statements (76%) | elapsed 4m 30s | ETA 1m 26s
+[26/33] University_of_Plymouth --- Jonathan_Kestenbaum,_Baron_Kestenbaum (head of government)
+  LLM: University_of_Plymouth [entity]
+  skip (duplicate content): 2010 United Kingdom student protests
+  LLM: 3D modeling [linked]
+  LLM: Abertay University [linked]
+  LLM: Jonathan_Kestenbaum,_Baron_Kestenbaum [entity]
+  LLM: Apax Partners [linked]
+  LLM: Bnei Akiva [linked]
+  LLM: Britain Israel Communications and Research Centre [linked]
+  progress: 26/33 statements (79%) | elapsed 4m 39s | ETA 1m 15s
+[27/33] University_of_Sheffield --- Association_of_Commonwealth_Universities (affiliation)
+  LLM: University_of_Sheffield [entity]
+  skip (duplicate content): 2010 United Kingdom student protests
+  LLM: 2022-2023 University of Sheffield protests [linked]
+  skip (duplicate content): 2022–2023 University of Sheffield protests
+  LLM: Association_of_Commonwealth_Universities [entity]
+  LLM: 4EU+ Alliance [linked]
+  LLM: Academy of Scientific and Innovative Research [linked]
+  LLM: Acharya Nagarjuna University [linked]
+  progress: 27/33 statements (82%) | elapsed 4m 46s | ETA 1m 03s
+[28/33] University_of_Strathclyde --- Robert_Smith,_Baron_Smith_of_Kelvin (head of government)
+  LLM: University_of_Strathclyde [entity]
+  skip (duplicate content): 2010 United Kingdom student protests
+  LLM: A-level (United Kingdom) [linked]
+  LLM: Aalborg University [linked]
+  LLM: Robert_Smith,_Baron_Smith_of_Kelvin [entity]
+  LLM: 2014 New Year Honours [linked]
+  LLM: 2014 Scottish independence referendum [linked]
+  LLM: 3i [linked]
+  progress: 28/33 statements (85%) | elapsed 5m 02s | ETA 54s
+[29/33] Valley_of_the_Giants_(film) --- William_Keighley (director)
+  LLM: Valley_of_the_Giants_(film) [entity]
+  skip (duplicate content): AFI Catalog of Feature Films
+  LLM: Addison Richards [linked]
+  LLM: Adolph Deutsch [linked]
+  LLM: William_Keighley [entity]
+  LLM: Babbitt (1934 film) [linked]
+  LLM: Big Hearted Herbert [linked]
+  LLM: Broadway theatre [linked]
+  progress: 29/33 statements (88%) | elapsed 5m 11s | ETA 42s
+[30/33] Vampire_Circus --- Robert_Young_(director) (director)
+  LLM: Vampire_Circus [entity]
+  skip (duplicate content): 20th Century Fox
+  LLM: Adrienne Corri [linked]
+  LLM: AllRovi [linked]
+  LLM: Robert_Young_(director) [entity]
+  LLM: A Fish Called Wanda [linked]
+  LLM: BAFTA [linked]
+  LLM: Bergerac (TV series) [linked]
+  progress: 30/33 statements (91%) | elapsed 5m 21s | ETA 32s
+[31/33] Veeram_(2014_film) --- B._Venkatrama_Reddy (producer)
+  LLM: Veeram_(2014_film) [entity]
+  LLM: 1 (2014 film) [linked]
+  LLM: 62nd Filmfare Awards South [linked]
+  LLM: 9th Vijay Awards [linked]
+  LLM: B._Venkatrama_Reddy [entity]
+  LLM: Andhra Pradesh (magazine) [linked]
+  LLM: B. Nagi Reddy [linked]
+  LLM: Bairavaa [linked]
+  progress: 31/33 statements (94%) | elapsed 5m 32s | ETA 21s
+[32/33] Vincenzo_Di_Nicola --- Clinical_psychology (is the study of)
+  LLM: Vincenzo_Di_Nicola [entity]
+  LLM: A Stranger in the Family [linked]
+  LLM: Addiction medicine [linked]
+  LLM: Alain Badiou [linked]
+  LLM: Clinical_psychology [entity]
+  LLM: 2021 Facebook leak [linked]
+  skip (duplicate content): Abnormal psychology
+  skip (duplicate content): Abraham Maslow
+  progress: 32/33 statements (97%) | elapsed 5m 42s | ETA 10s
+[33/33] Wilfrid_Laurier_University --- Milton,_Ontario (located in the administrative territorial entity)
+  LLM: Wilfrid_Laurier_University [entity]
+  LLM: Acadia University [linked]
+  LLM: Alberta University of the Arts [linked]
+  LLM: Algoma University [linked]
+  LLM: Milton,_Ontario [entity]
+  LLM: 2014 Canadian Soccer League season [linked]
+  LLM: 2015 Pan American Games [linked]
+  LLM: 2016 Rio Olympics [linked]
+  progress: 33/33 statements (100%) | elapsed 5m 54s | ETA 0s
+done: 33 statements in 5m 54s
+run | statements_covered | coverage | pages_written | calls | call_errors | truncated_length | no_response | mean_generated_tokens | mean_seconds | total_seconds
+deepseek-r1_14b | 33 | 1.0 | 241 | 241 | 0 | 0 | 183 | 327.929 | 4.927 | 1187.3
+gemma4_e2b | 33 | 1.0 | 241 | 241 | 0 | 0 | 200 | 377.909 | 1.318 | 317.7
+
+wrote results/subset_v1/summary.csv
+wrote results/subset_v1/per_relation.csv

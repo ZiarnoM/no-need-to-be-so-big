@@ -13,5 +13,11 @@ results/*
 !results/.gitkeep
 *.log
 data/cache/
-data/kg/
+data/kg/*
+
+# outputs of the subset_v1 ablation (kept for the report)
+!results/subset_v1/
+!results/subset_v1/_logs/*.log
+results/subset_v1/_logs/ollama.log
+!data/kg/subset_v1/
 

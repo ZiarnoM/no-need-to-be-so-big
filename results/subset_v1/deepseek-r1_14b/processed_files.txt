@@ -1,0 +1,241 @@
+results/subset_v1/deepseek-r1_14b/Along_Came_Daffy.jsonl | along came daffy_friz freleng
+results/subset_v1/deepseek-r1_14b/(Blooper) Bunny.jsonl | along came daffy_friz freleng
+results/subset_v1/deepseek-r1_14b/14 Carrot Rabbit.jsonl | along came daffy_friz freleng
+results/subset_v1/deepseek-r1_14b/A-Haunting We Will Go (1966 film).jsonl | along came daffy_friz freleng
+results/subset_v1/deepseek-r1_14b/Friz_Freleng.jsonl | along came daffy_friz freleng
+results/subset_v1/deepseek-r1_14b/1982 animators' strike.jsonl | along came daffy_friz freleng
+results/subset_v1/deepseek-r1_14b/A Bird in a Bonnet.jsonl | along came daffy_friz freleng
+results/subset_v1/deepseek-r1_14b/American_Wedding.jsonl | american wedding_eugene levy
+results/subset_v1/deepseek-r1_14b/Adam Herz.jsonl | american wedding_eugene levy
+results/subset_v1/deepseek-r1_14b/All-American Rejects.jsonl | american wedding_eugene levy
+results/subset_v1/deepseek-r1_14b/AllMusic.jsonl | american wedding_eugene levy
+results/subset_v1/deepseek-r1_14b/Eugene_Levy.jsonl | american wedding_eugene levy
+results/subset_v1/deepseek-r1_14b/(Everything I Do) I Do It for You.jsonl | american wedding_eugene levy
+results/subset_v1/deepseek-r1_14b/(I'm Gonna) Love Me Again.jsonl | american wedding_eugene levy
+results/subset_v1/deepseek-r1_14b/76th Primetime Emmy Awards.jsonl | american wedding_eugene levy
+results/subset_v1/deepseek-r1_14b/Anandamanandamaye.jsonl | anandamanandamaye_ramoji rao
+results/subset_v1/deepseek-r1_14b/Aagadu.jsonl | anandamanandamaye_ramoji rao
+results/subset_v1/deepseek-r1_14b/Ajayan Vincent.jsonl | anandamanandamaye_ramoji rao
+results/subset_v1/deepseek-r1_14b/Amanchi Venkata Subrahmanyam.jsonl | anandamanandamaye_ramoji rao
+results/subset_v1/deepseek-r1_14b/Ramoji_Rao.jsonl | anandamanandamaye_ramoji rao
+results/subset_v1/deepseek-r1_14b/56th Filmfare Awards South.jsonl | anandamanandamaye_ramoji rao
+results/subset_v1/deepseek-r1_14b/57th Filmfare Awards South.jsonl | anandamanandamaye_ramoji rao
+results/subset_v1/deepseek-r1_14b/58th Filmfare Awards South.jsonl | anandamanandamaye_ramoji rao
+results/subset_v1/deepseek-r1_14b/At_the_Earth's_Core_(film).jsonl | at the earth's core (film)_american international pictures
+results/subset_v1/deepseek-r1_14b/AFI Catalog of Feature Films.jsonl | at the earth's core (film)_american international pictures
+results/subset_v1/deepseek-r1_14b/A Boyfriend for Christmas.jsonl | at the earth's core (film)_american international pictures
+results/subset_v1/deepseek-r1_14b/A Touch of Love (1969 film).jsonl | at the earth's core (film)_american international pictures
+results/subset_v1/deepseek-r1_14b/American_International_Pictures.jsonl | at the earth's core (film)_american international pictures
+results/subset_v1/deepseek-r1_14b/20th Century Family.jsonl | at the earth's core (film)_american international pictures
+results/subset_v1/deepseek-r1_14b/20th Century Fox.jsonl | at the earth's core (film)_american international pictures
+results/subset_v1/deepseek-r1_14b/Bosko's_Knight-Mare.jsonl | bosko's knight-mare_leon schlesinger
+results/subset_v1/deepseek-r1_14b/A Great Big Bunch of You.jsonl | bosko's knight-mare_leon schlesinger
+results/subset_v1/deepseek-r1_14b/A Rainy Day (1940 film).jsonl | bosko's knight-mare_leon schlesinger
+results/subset_v1/deepseek-r1_14b/Abdul the Bulbul-Ameer.jsonl | bosko's knight-mare_leon schlesinger
+results/subset_v1/deepseek-r1_14b/Leon_Schlesinger.jsonl | bosko's knight-mare_leon schlesinger
+results/subset_v1/deepseek-r1_14b/A Political Cartoon.jsonl | bosko's knight-mare_leon schlesinger
+results/subset_v1/deepseek-r1_14b/Academy Awards.jsonl | bosko's knight-mare_leon schlesinger
+results/subset_v1/deepseek-r1_14b/Acme Corporation.jsonl | bosko's knight-mare_leon schlesinger
+results/subset_v1/deepseek-r1_14b/Dark_Victory.jsonl | dark victory_ronald reagan
+results/subset_v1/deepseek-r1_14b/'Til We Meet Again.jsonl | dark victory_ronald reagan
+results/subset_v1/deepseek-r1_14b/AFI's 100 Years...100 Cheers.jsonl | dark victory_ronald reagan
+results/subset_v1/deepseek-r1_14b/AFI's 100 Years...100 Passions.jsonl | dark victory_ronald reagan
+results/subset_v1/deepseek-r1_14b/Ronald_Reagan.jsonl | dark victory_ronald reagan
+results/subset_v1/deepseek-r1_14b/12-3 incident.jsonl | dark victory_ronald reagan
+results/subset_v1/deepseek-r1_14b/14 July Revolution.jsonl | dark victory_ronald reagan
+results/subset_v1/deepseek-r1_14b/15 August 1975 Bangladeshi coup d'état.jsonl | dark victory_ronald reagan
+results/subset_v1/deepseek-r1_14b/Darling_(2007_Indian_film).jsonl | darling (2007 indian film)_fardeen khan
+results/subset_v1/deepseek-r1_14b/12 'O' Clock (film).jsonl | darling (2007 indian film)_fardeen khan
+results/subset_v1/deepseek-r1_14b/365 Days (2015 film).jsonl | darling (2007 indian film)_fardeen khan
+results/subset_v1/deepseek-r1_14b/A Day in the Life of Lakshmi Manchu's Feet.jsonl | darling (2007 indian film)_fardeen khan
+results/subset_v1/deepseek-r1_14b/Fardeen_Khan.jsonl | darling (2007 indian film)_fardeen khan
+results/subset_v1/deepseek-r1_14b/44th Filmfare Awards.jsonl | darling (2007 indian film)_fardeen khan
+results/subset_v1/deepseek-r1_14b/Aamir Khan.jsonl | darling (2007 indian film)_fardeen khan
+results/subset_v1/deepseek-r1_14b/David_Gale.jsonl | david gale_california
+results/subset_v1/deepseek-r1_14b/Abraham Charnes.jsonl | david gale_california
+results/subset_v1/deepseek-r1_14b/Adrian Lewis (mathematician).jsonl | david gale_california
+results/subset_v1/deepseek-r1_14b/Alan J. Hoffman.jsonl | david gale_california
+results/subset_v1/deepseek-r1_14b/California.jsonl | david gale_california
+results/subset_v1/deepseek-r1_14b/'Aziziya.jsonl | david gale_california
+results/subset_v1/deepseek-r1_14b/110th U.S. Congress.jsonl | david gale_california
+results/subset_v1/deepseek-r1_14b/1850 United States census.jsonl | david gale_california
+results/subset_v1/deepseek-r1_14b/David_Goodall_(botanist).jsonl | david goodall (botanist)_liestal
+results/subset_v1/deepseek-r1_14b/2016 Australia Day Honours.jsonl | david goodall (botanist)_liestal
+results/subset_v1/deepseek-r1_14b/ABC News Online.jsonl | david goodall (botanist)_liestal
+results/subset_v1/deepseek-r1_14b/Agronomy.jsonl | david goodall (botanist)_liestal
+results/subset_v1/deepseek-r1_14b/Liestal.jsonl | david goodall (botanist)_liestal
+results/subset_v1/deepseek-r1_14b/1984 Winter Olympics.jsonl | david goodall (botanist)_liestal
+results/subset_v1/deepseek-r1_14b/2007 Swiss federal election.jsonl | david goodall (botanist)_liestal
+results/subset_v1/deepseek-r1_14b/2012 Summer Olympics.jsonl | david goodall (botanist)_liestal
+results/subset_v1/deepseek-r1_14b/David_Gries.jsonl | david gries_taylor booth (mathematician)
+results/subset_v1/deepseek-r1_14b/ACM SIGSOFT Software Engineering Notes.jsonl | david gries_taylor booth (mathematician)
+results/subset_v1/deepseek-r1_14b/ALCOR.jsonl | david gries_taylor booth (mathematician)
+results/subset_v1/deepseek-r1_14b/ALGO.jsonl | david gries_taylor booth (mathematician)
+results/subset_v1/deepseek-r1_14b/Taylor_Booth_(mathematician).jsonl | david gries_taylor booth (mathematician)
+results/subset_v1/deepseek-r1_14b/American Society for Engineering Education.jsonl | david gries_taylor booth (mathematician)
+results/subset_v1/deepseek-r1_14b/Automata theory.jsonl | david gries_taylor booth (mathematician)
+results/subset_v1/deepseek-r1_14b/CSAB (professional organization).jsonl | david gries_taylor booth (mathematician)
+results/subset_v1/deepseek-r1_14b/Davy_Crockett__King_of_the_Wild_Frontier.jsonl | davy crockett  king of the wild frontier_walt disney pictures
+results/subset_v1/deepseek-r1_14b/Adventure film.jsonl | davy crockett  king of the wild frontier_walt disney pictures
+results/subset_v1/deepseek-r1_14b/Alamo_ The Price of Freedom.jsonl | davy crockett  king of the wild frontier_walt disney pictures
+results/subset_v1/deepseek-r1_14b/Alamo Cenotaph.jsonl | davy crockett  king of the wild frontier_walt disney pictures
+results/subset_v1/deepseek-r1_14b/Walt_Disney_Pictures.jsonl | davy crockett  king of the wild frontier_walt disney pictures
+results/subset_v1/deepseek-r1_14b/2010 in film.jsonl | davy crockett  king of the wild frontier_walt disney pictures
+results/subset_v1/deepseek-r1_14b/20th Century Animation.jsonl | davy crockett  king of the wild frontier_walt disney pictures
+results/subset_v1/deepseek-r1_14b/Garfield_Gets_Real.jsonl | garfield gets real_davis entertainment
+results/subset_v1/deepseek-r1_14b/20th Century Fox Home Entertainment.jsonl | garfield gets real_davis entertainment
+results/subset_v1/deepseek-r1_14b/A Garfield Christmas.jsonl | garfield gets real_davis entertainment
+results/subset_v1/deepseek-r1_14b/Davis_Entertainment.jsonl | garfield gets real_davis entertainment
+results/subset_v1/deepseek-r1_14b/1987 in film.jsonl | garfield gets real_davis entertainment
+results/subset_v1/deepseek-r1_14b/1993 in film.jsonl | garfield gets real_davis entertainment
+results/subset_v1/deepseek-r1_14b/1995 in film.jsonl | garfield gets real_davis entertainment
+results/subset_v1/deepseek-r1_14b/George_de_Hevesy.jsonl | george de hevesy_freiburg im breisgau
+results/subset_v1/deepseek-r1_14b/10444 de Hevesy.jsonl | george de hevesy_freiburg im breisgau
+results/subset_v1/deepseek-r1_14b/1943 Nobel Prize in Literature.jsonl | george de hevesy_freiburg im breisgau
+results/subset_v1/deepseek-r1_14b/Aaron Ciechanover.jsonl | george de hevesy_freiburg im breisgau
+results/subset_v1/deepseek-r1_14b/Freiburg_im_Breisgau.jsonl | george de hevesy_freiburg im breisgau
+results/subset_v1/deepseek-r1_14b/1. Damen-Basketball-Bundesliga.jsonl | george de hevesy_freiburg im breisgau
+results/subset_v1/deepseek-r1_14b/1907 German football championship.jsonl | george de hevesy_freiburg im breisgau
+results/subset_v1/deepseek-r1_14b/1992 Summer Olympics.jsonl | george de hevesy_freiburg im breisgau
+results/subset_v1/deepseek-r1_14b/J._Robert_Oppenheimer.jsonl | j. robert oppenheimer_enrico fermi award
+results/subset_v1/deepseek-r1_14b/1934 West Coast waterfront strike.jsonl | j. robert oppenheimer_enrico fermi award
+results/subset_v1/deepseek-r1_14b/1936 United States presidential election.jsonl | j. robert oppenheimer_enrico fermi award
+results/subset_v1/deepseek-r1_14b/200th Coast Artillery (United States).jsonl | j. robert oppenheimer_enrico fermi award
+results/subset_v1/deepseek-r1_14b/Enrico_Fermi_Award.jsonl | j. robert oppenheimer_enrico fermi award
+results/subset_v1/deepseek-r1_14b/Alexander Hollaender.jsonl | j. robert oppenheimer_enrico fermi award
+results/subset_v1/deepseek-r1_14b/Allen J. Bard.jsonl | j. robert oppenheimer_enrico fermi award
+results/subset_v1/deepseek-r1_14b/Alvin M. Weinberg.jsonl | j. robert oppenheimer_enrico fermi award
+results/subset_v1/deepseek-r1_14b/Jonathan_D._Cohen.jsonl | jonathan d. cohen_apa award for distinguished scientific contributions to psychology
+results/subset_v1/deepseek-r1_14b/APA Award for Distinguished Scientific Contributions to Psychology.jsonl | jonathan d. cohen_apa award for distinguished scientific contributions to psychology
+results/subset_v1/deepseek-r1_14b/American Association for the Advancement of Science.jsonl | jonathan d. cohen_apa award for distinguished scientific contributions to psychology
+results/subset_v1/deepseek-r1_14b/Association for Psychological Science.jsonl | jonathan d. cohen_apa award for distinguished scientific contributions to psychology
+results/subset_v1/deepseek-r1_14b/Lawrence_Alexander_Hardie.jsonl | lawrence alexander hardie_kwazulu-natal
+results/subset_v1/deepseek-r1_14b/Assistant professor.jsonl | lawrence alexander hardie_kwazulu-natal
+results/subset_v1/deepseek-r1_14b/Baltimore Sun.jsonl | lawrence alexander hardie_kwazulu-natal
+results/subset_v1/deepseek-r1_14b/Bibcode (identifier).jsonl | lawrence alexander hardie_kwazulu-natal
+results/subset_v1/deepseek-r1_14b/KwaZulu-Natal.jsonl | lawrence alexander hardie_kwazulu-natal
+results/subset_v1/deepseek-r1_14b/2004 South African general election.jsonl | lawrence alexander hardie_kwazulu-natal
+results/subset_v1/deepseek-r1_14b/2011 South African census.jsonl | lawrence alexander hardie_kwazulu-natal
+results/subset_v1/deepseek-r1_14b/2022 South African census.jsonl | lawrence alexander hardie_kwazulu-natal
+results/subset_v1/deepseek-r1_14b/Manonmaniam_Sundaranar_University.jsonl | manonmaniam sundaranar university_university grants commission (india)
+results/subset_v1/deepseek-r1_14b/AMET University.jsonl | manonmaniam sundaranar university_university grants commission (india)
+results/subset_v1/deepseek-r1_14b/Alwarkurichi.jsonl | manonmaniam sundaranar university_university grants commission (india)
+results/subset_v1/deepseek-r1_14b/Amrita Vishwa Vidyapeetham.jsonl | manonmaniam sundaranar university_university grants commission (india)
+results/subset_v1/deepseek-r1_14b/University_Grants_Commission_(India).jsonl | manonmaniam sundaranar university_university grants commission (india)
+results/subset_v1/deepseek-r1_14b/Abul Kalam Azad.jsonl | manonmaniam sundaranar university_university grants commission (india)
+results/subset_v1/deepseek-r1_14b/Administrative Reforms Commission.jsonl | manonmaniam sundaranar university_university grants commission (india)
+results/subset_v1/deepseek-r1_14b/Affiliated college.jsonl | manonmaniam sundaranar university_university grants commission (india)
+results/subset_v1/deepseek-r1_14b/Michael_Cole_(psychologist).jsonl | michael cole (psychologist)_cultural psychology
+results/subset_v1/deepseek-r1_14b/APA Award for Distinguished Contributions to the International Advancement of Psychology.jsonl | michael cole (psychologist)_cultural psychology
+results/subset_v1/deepseek-r1_14b/American Academy of Arts and Sciences.jsonl | michael cole (psychologist)_cultural psychology
+results/subset_v1/deepseek-r1_14b/Cross-cultural psychology.jsonl | michael cole (psychologist)_cultural psychology
+results/subset_v1/deepseek-r1_14b/Cultural_psychology.jsonl | michael cole (psychologist)_cultural psychology
+results/subset_v1/deepseek-r1_14b/Abnormal psychology.jsonl | michael cole (psychologist)_cultural psychology
+results/subset_v1/deepseek-r1_14b/Abraham Maslow.jsonl | michael cole (psychologist)_cultural psychology
+results/subset_v1/deepseek-r1_14b/Acculturation.jsonl | michael cole (psychologist)_cultural psychology
+results/subset_v1/deepseek-r1_14b/Pondicherry_University.jsonl | pondicherry university_university grants commission (india)
+results/subset_v1/deepseek-r1_14b/'96 (film).jsonl | pondicherry university_university grants commission (india)
+results/subset_v1/deepseek-r1_14b/AICTE.jsonl | pondicherry university_university grants commission (india)
+results/subset_v1/deepseek-r1_14b/Aligarh Muslim University.jsonl | pondicherry university_university grants commission (india)
+results/subset_v1/deepseek-r1_14b/Robert_Bell_(Canadian_geologist).jsonl | robert bell (canadian geologist)_toronto
+results/subset_v1/deepseek-r1_14b/American Geographical Society.jsonl | robert bell (canadian geologist)_toronto
+results/subset_v1/deepseek-r1_14b/Andrew Bell (minister).jsonl | robert bell (canadian geologist)_toronto
+results/subset_v1/deepseek-r1_14b/Arctic.jsonl | robert bell (canadian geologist)_toronto
+results/subset_v1/deepseek-r1_14b/Toronto.jsonl | robert bell (canadian geologist)_toronto
+results/subset_v1/deepseek-r1_14b/1918 Toronto anti-Greek riot.jsonl | robert bell (canadian geologist)_toronto
+results/subset_v1/deepseek-r1_14b/1936 North American heat wave.jsonl | robert bell (canadian geologist)_toronto
+results/subset_v1/deepseek-r1_14b/1951 Pan American Games.jsonl | robert bell (canadian geologist)_toronto
+results/subset_v1/deepseek-r1_14b/SNDT_Women's_University.jsonl | sndt women's university_mumbai
+results/subset_v1/deepseek-r1_14b/1993 Bombay bombings.jsonl | sndt women's university_mumbai
+results/subset_v1/deepseek-r1_14b/2008 Mumbai attacks.jsonl | sndt women's university_mumbai
+results/subset_v1/deepseek-r1_14b/Administrative divisions of Mumbai.jsonl | sndt women's university_mumbai
+results/subset_v1/deepseek-r1_14b/Mumbai.jsonl | sndt women's university_mumbai
+results/subset_v1/deepseek-r1_14b/1,000,000,000.jsonl | sndt women's university_mumbai
+results/subset_v1/deepseek-r1_14b/1,000,000,000,000.jsonl | sndt women's university_mumbai
+results/subset_v1/deepseek-r1_14b/10+2+3 plan.jsonl | sndt women's university_mumbai
+results/subset_v1/deepseek-r1_14b/Sergi_Jikia.jsonl | sergi jikia_martvili municipality
+results/subset_v1/deepseek-r1_14b/Democratic Republic of Georgia.jsonl | sergi jikia_martvili municipality
+results/subset_v1/deepseek-r1_14b/Evliya Çelebi.jsonl | sergi jikia_martvili municipality
+results/subset_v1/deepseek-r1_14b/Georgia (country).jsonl | sergi jikia_martvili municipality
+results/subset_v1/deepseek-r1_14b/Martvili_Municipality.jsonl | sergi jikia_martvili municipality
+results/subset_v1/deepseek-r1_14b/2021 Georgian local elections.jsonl | sergi jikia_martvili municipality
+results/subset_v1/deepseek-r1_14b/Abasha Municipality.jsonl | sergi jikia_martvili municipality
+results/subset_v1/deepseek-r1_14b/Abkhazia.jsonl | sergi jikia_martvili municipality
+results/subset_v1/deepseek-r1_14b/Tracy_Palmer.jsonl | tracy palmer_molecular biology
+results/subset_v1/deepseek-r1_14b/Academy of Medical Sciences (United Kingdom).jsonl | tracy palmer_molecular biology
+results/subset_v1/deepseek-r1_14b/Adi Shamir.jsonl | tracy palmer_molecular biology
+results/subset_v1/deepseek-r1_14b/Albrecht Hofmann.jsonl | tracy palmer_molecular biology
+results/subset_v1/deepseek-r1_14b/Molecular_biology.jsonl | tracy palmer_molecular biology
+results/subset_v1/deepseek-r1_14b/Abiogenesis.jsonl | tracy palmer_molecular biology
+results/subset_v1/deepseek-r1_14b/Acarology.jsonl | tracy palmer_molecular biology
+results/subset_v1/deepseek-r1_14b/Actinide chemistry.jsonl | tracy palmer_molecular biology
+results/subset_v1/deepseek-r1_14b/University_of_Derby.jsonl | university of derby_william cavendish, earl of burlington
+results/subset_v1/deepseek-r1_14b/2010 United Kingdom student protests.jsonl | university of derby_william cavendish, earl of burlington
+results/subset_v1/deepseek-r1_14b/6th Duke of Devonshire.jsonl | university of derby_william cavendish, earl of burlington
+results/subset_v1/deepseek-r1_14b/A38 road.jsonl | university of derby_william cavendish, earl of burlington
+results/subset_v1/deepseek-r1_14b/William_Cavendish,_Earl_of_Burlington.jsonl | university of derby_william cavendish, earl of burlington
+results/subset_v1/deepseek-r1_14b/Alastair Gordon, Earl of Aboyne.jsonl | university of derby_william cavendish, earl of burlington
+results/subset_v1/deepseek-r1_14b/University_of_Jammu.jsonl | university of jammu_jammu
+results/subset_v1/deepseek-r1_14b/2002 Jammu and Kashmir Legislative Assembly election.jsonl | university of jammu_jammu
+results/subset_v1/deepseek-r1_14b/2008 Jammu and Kashmir Legislative Assembly election.jsonl | university of jammu_jammu
+results/subset_v1/deepseek-r1_14b/2014 Jammu and Kashmir Legislative Assembly election.jsonl | university of jammu_jammu
+results/subset_v1/deepseek-r1_14b/Jammu.jsonl | university of jammu_jammu
+results/subset_v1/deepseek-r1_14b/1941 Census of India.jsonl | university of jammu_jammu
+results/subset_v1/deepseek-r1_14b/1947 Indo-Pakistani War.jsonl | university of jammu_jammu
+results/subset_v1/deepseek-r1_14b/1947 Jammu massacres.jsonl | university of jammu_jammu
+results/subset_v1/deepseek-r1_14b/University_of_Plymouth.jsonl | university of plymouth_jonathan kestenbaum, baron kestenbaum
+results/subset_v1/deepseek-r1_14b/3D modeling.jsonl | university of plymouth_jonathan kestenbaum, baron kestenbaum
+results/subset_v1/deepseek-r1_14b/Abertay University.jsonl | university of plymouth_jonathan kestenbaum, baron kestenbaum
+results/subset_v1/deepseek-r1_14b/Jonathan_Kestenbaum,_Baron_Kestenbaum.jsonl | university of plymouth_jonathan kestenbaum, baron kestenbaum
+results/subset_v1/deepseek-r1_14b/Apax Partners.jsonl | university of plymouth_jonathan kestenbaum, baron kestenbaum
+results/subset_v1/deepseek-r1_14b/Bnei Akiva.jsonl | university of plymouth_jonathan kestenbaum, baron kestenbaum
+results/subset_v1/deepseek-r1_14b/Britain Israel Communications and Research Centre.jsonl | university of plymouth_jonathan kestenbaum, baron kestenbaum
+results/subset_v1/deepseek-r1_14b/University_of_Sheffield.jsonl | university of sheffield_association of commonwealth universities
+results/subset_v1/deepseek-r1_14b/2022-2023 University of Sheffield protests.jsonl | university of sheffield_association of commonwealth universities
+results/subset_v1/deepseek-r1_14b/Association_of_Commonwealth_Universities.jsonl | university of sheffield_association of commonwealth universities
+results/subset_v1/deepseek-r1_14b/4EU+ Alliance.jsonl | university of sheffield_association of commonwealth universities
+results/subset_v1/deepseek-r1_14b/Academy of Scientific and Innovative Research.jsonl | university of sheffield_association of commonwealth universities
+results/subset_v1/deepseek-r1_14b/Acharya Nagarjuna University.jsonl | university of sheffield_association of commonwealth universities
+results/subset_v1/deepseek-r1_14b/University_of_Strathclyde.jsonl | university of strathclyde_robert smith, baron smith of kelvin
+results/subset_v1/deepseek-r1_14b/A-level (United Kingdom).jsonl | university of strathclyde_robert smith, baron smith of kelvin
+results/subset_v1/deepseek-r1_14b/Aalborg University.jsonl | university of strathclyde_robert smith, baron smith of kelvin
+results/subset_v1/deepseek-r1_14b/Robert_Smith,_Baron_Smith_of_Kelvin.jsonl | university of strathclyde_robert smith, baron smith of kelvin
+results/subset_v1/deepseek-r1_14b/2014 New Year Honours.jsonl | university of strathclyde_robert smith, baron smith of kelvin
+results/subset_v1/deepseek-r1_14b/2014 Scottish independence referendum.jsonl | university of strathclyde_robert smith, baron smith of kelvin
+results/subset_v1/deepseek-r1_14b/3i.jsonl | university of strathclyde_robert smith, baron smith of kelvin
+results/subset_v1/deepseek-r1_14b/Valley_of_the_Giants_(film).jsonl | valley of the giants (film)_william keighley
+results/subset_v1/deepseek-r1_14b/Addison Richards.jsonl | valley of the giants (film)_william keighley
+results/subset_v1/deepseek-r1_14b/Adolph Deutsch.jsonl | valley of the giants (film)_william keighley
+results/subset_v1/deepseek-r1_14b/William_Keighley.jsonl | valley of the giants (film)_william keighley
+results/subset_v1/deepseek-r1_14b/Babbitt (1934 film).jsonl | valley of the giants (film)_william keighley
+results/subset_v1/deepseek-r1_14b/Big Hearted Herbert.jsonl | valley of the giants (film)_william keighley
+results/subset_v1/deepseek-r1_14b/Broadway theatre.jsonl | valley of the giants (film)_william keighley
+results/subset_v1/deepseek-r1_14b/Vampire_Circus.jsonl | vampire circus_robert young (director)
+results/subset_v1/deepseek-r1_14b/Adrienne Corri.jsonl | vampire circus_robert young (director)
+results/subset_v1/deepseek-r1_14b/AllRovi.jsonl | vampire circus_robert young (director)
+results/subset_v1/deepseek-r1_14b/Robert_Young_(director).jsonl | vampire circus_robert young (director)
+results/subset_v1/deepseek-r1_14b/A Fish Called Wanda.jsonl | vampire circus_robert young (director)
+results/subset_v1/deepseek-r1_14b/BAFTA.jsonl | vampire circus_robert young (director)
+results/subset_v1/deepseek-r1_14b/Bergerac (TV series).jsonl | vampire circus_robert young (director)
+results/subset_v1/deepseek-r1_14b/Veeram_(2014_film).jsonl | veeram (2014 film)_b. venkatrama reddy
+results/subset_v1/deepseek-r1_14b/1 (2014 film).jsonl | veeram (2014 film)_b. venkatrama reddy
+results/subset_v1/deepseek-r1_14b/62nd Filmfare Awards South.jsonl | veeram (2014 film)_b. venkatrama reddy
+results/subset_v1/deepseek-r1_14b/9th Vijay Awards.jsonl | veeram (2014 film)_b. venkatrama reddy
+results/subset_v1/deepseek-r1_14b/B._Venkatrama_Reddy.jsonl | veeram (2014 film)_b. venkatrama reddy
+results/subset_v1/deepseek-r1_14b/Andhra Pradesh (magazine).jsonl | veeram (2014 film)_b. venkatrama reddy
+results/subset_v1/deepseek-r1_14b/B. Nagi Reddy.jsonl | veeram (2014 film)_b. venkatrama reddy
+results/subset_v1/deepseek-r1_14b/Bairavaa.jsonl | veeram (2014 film)_b. venkatrama reddy
+results/subset_v1/deepseek-r1_14b/Vincenzo_Di_Nicola.jsonl | vincenzo di nicola_clinical psychology
+results/subset_v1/deepseek-r1_14b/A Stranger in the Family.jsonl | vincenzo di nicola_clinical psychology
+results/subset_v1/deepseek-r1_14b/Addiction medicine.jsonl | vincenzo di nicola_clinical psychology
+results/subset_v1/deepseek-r1_14b/Alain Badiou.jsonl | vincenzo di nicola_clinical psychology
+results/subset_v1/deepseek-r1_14b/Clinical_psychology.jsonl | vincenzo di nicola_clinical psychology
+results/subset_v1/deepseek-r1_14b/2021 Facebook leak.jsonl | vincenzo di nicola_clinical psychology
+results/subset_v1/deepseek-r1_14b/Wilfrid_Laurier_University.jsonl | wilfrid laurier university_milton, ontario
+results/subset_v1/deepseek-r1_14b/Acadia University.jsonl | wilfrid laurier university_milton, ontario
+results/subset_v1/deepseek-r1_14b/Alberta University of the Arts.jsonl | wilfrid laurier university_milton, ontario
+results/subset_v1/deepseek-r1_14b/Algoma University.jsonl | wilfrid laurier university_milton, ontario
+results/subset_v1/deepseek-r1_14b/Milton,_Ontario.jsonl | wilfrid laurier university_milton, ontario
+results/subset_v1/deepseek-r1_14b/2014 Canadian Soccer League season.jsonl | wilfrid laurier university_milton, ontario
+results/subset_v1/deepseek-r1_14b/2015 Pan American Games.jsonl | wilfrid laurier university_milton, ontario
+results/subset_v1/deepseek-r1_14b/2016 Rio Olympics.jsonl | wilfrid laurier university_milton, ontario

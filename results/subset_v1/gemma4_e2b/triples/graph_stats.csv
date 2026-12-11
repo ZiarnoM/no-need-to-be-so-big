@@ -1,0 +1,34 @@
+statement_id,relation,triples,primary,secondary,schema_aligned,literal_objects,nodes,linked_nodes,subject_in_graph,object_in_graph,claim_triple,claim_pair_edge,claim_path_length
+Correct_Final_movie-director_movie-director-18_wiki,director,13,13,0,13,1,8,7,True,True,True,True,1
+Correct_Final_movie-director_movie-director-21_wiki,director,13,13,0,11,1,6,6,True,True,True,True,1
+Correct_Final_movie-director_movie-director-2_wiki,director,6,6,0,6,2,5,3,True,True,True,True,1
+Correct_Final_movie-producer_movie-producer-0_wiki,producer,6,6,0,6,0,5,5,False,True,False,False,
+Correct_Final_movie-producer_movie-producer-33_wiki,producer,5,5,0,5,2,4,4,True,True,True,True,1
+Correct_Final_movie-producer_movie-producer-3_wiki,producer,7,7,0,7,1,6,5,True,True,True,True,1
+Correct_Final_movie-productionCompany_movie-productionCompany-15_wiki,production company,11,11,0,11,1,9,5,False,False,False,False,
+Correct_Final_movie-productionCompany_movie-productionCompany-28_wiki,production company,18,18,0,8,2,10,6,False,False,False,False,
+Correct_Final_movie-productionCompany_movie-productionCompany-29_wiki,production company,20,20,0,20,0,12,7,True,True,True,True,1
+Correct_Final_movie-starring_movie-starring-10_wiki,cast member,3,3,0,3,1,3,3,True,True,True,True,1
+Correct_Final_movie-starring_movie-starring-25_wiki,cast member,2,2,0,2,1,2,2,True,True,True,True,1
+Correct_Final_movie-starring_movie-starring-6_wiki,cast member,4,4,0,4,0,4,2,False,True,False,False,
+Correct_Final_scientist-academicDiscipline_scientist-academicDiscipline-14_wiki,is the study of,18,18,0,18,0,17,12,True,True,False,True,1
+Correct_Final_scientist-academicDiscipline_scientist-academicDiscipline-2_wiki,is the study of,27,27,0,26,0,23,17,True,True,False,False,
+Correct_Final_scientist-academicDiscipline_scientist-academicDiscipline-30_wiki,is the study of,6,6,0,5,0,4,2,True,True,False,True,1
+Correct_Final_scientist-award_scientist-award-15_wiki,award received,0,0,0,0,0,0,0,False,False,False,False,
+Correct_Final_scientist-award_scientist-award-16_wiki,award received,3,3,0,3,0,3,1,False,True,False,False,
+Correct_Final_scientist-award_scientist-award-29_wiki,award received,3,3,0,3,2,2,2,False,True,False,False,
+Correct_Final_scientist-birthplace_scientist-birthplace-15_wiki,place of birth,2,2,0,2,0,3,3,True,True,True,True,1
+Correct_Final_scientist-birthplace_scientist-birthplace-21_wiki,place of birth,7,7,0,7,1,5,4,True,False,False,False,
+Correct_Final_scientist-birthplace_scientist-birthplace-23_wiki,place of birth,0,0,0,0,0,0,0,False,False,False,False,
+Correct_Final_scientist-deathPlace_scientist-deathPlace-17_wiki,place of death,3,3,0,3,0,3,2,False,True,False,False,
+Correct_Final_scientist-deathPlace_scientist-deathPlace-18_wiki,place of death,6,6,0,6,0,5,5,True,False,False,False,
+Correct_Final_scientist-deathPlace_scientist-deathPlace-1_wiki,place of death,8,8,0,8,1,4,4,True,True,True,True,1
+Correct_Final_university-affiliation_university-affiliation-13_wiki,affiliation,8,8,0,7,5,2,1,False,False,False,False,
+Correct_Final_university-affiliation_university-affiliation-30_wiki,affiliation,8,8,0,8,0,8,6,True,True,False,True,1
+Correct_Final_university-affiliation_university-affiliation-7_wiki,affiliation,7,7,0,5,1,3,2,True,False,False,False,
+Correct_Final_university-chancellor_university-chancellor-19_wiki,head of government,6,6,0,6,0,5,2,True,False,False,False,
+Correct_Final_university-chancellor_university-chancellor-22_wiki,head of government,6,6,0,6,0,6,5,True,True,False,True,1
+Correct_Final_university-chancellor_university-chancellor-3_wiki,head of government,19,19,0,18,2,13,9,True,True,False,True,1
+Correct_Final_university-city_university-city-15_wiki,located in the administrative territorial entity,19,19,0,16,0,11,6,True,True,True,True,1
+Correct_Final_university-city_university-city-27_wiki,located in the administrative territorial entity,17,17,0,17,0,9,7,True,True,True,True,1
+Correct_Final_university-city_university-city-30_wiki,located in the administrative territorial entity,17,17,0,15,0,14,9,True,True,True,True,1

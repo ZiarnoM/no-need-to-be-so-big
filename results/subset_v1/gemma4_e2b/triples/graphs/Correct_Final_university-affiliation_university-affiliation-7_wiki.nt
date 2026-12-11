@@ -1,0 +1,7 @@
+<http://dice-research.org/entity/Puduvai_Vaani> <http://www.wikidata.org/prop/direct/P127> <http://www.wikidata.org/entity/Q283032> .
+<http://dice-research.org/entity/Puduvai_Vaani> <http://www.wikidata.org/prop/direct/P361> <http://www.wikidata.org/entity/Q283032> .
+<http://www.wikidata.org/entity/Q283032> <http://dice-research.org/P-has_part> <http://dice-research.org/entity/Puduvai_Vaani> .
+<http://www.wikidata.org/entity/Q283032> <http://www.wikidata.org/prop/direct/P1830> <http://dice-research.org/entity/Puduvai_Vaani> .
+<http://www.wikidata.org/entity/Q5061269> <http://dice-research.org/P-parent_organization> <http://www.wikidata.org/entity/Q283032> .
+<http://www.wikidata.org/entity/Q5061269> <http://www.wikidata.org/prop/direct/P361> <http://www.wikidata.org/entity/Q283032> .
+<http://www.wikidata.org/entity/Q5061269> <http://www.wikidata.org/prop/direct/P571> "1992" .

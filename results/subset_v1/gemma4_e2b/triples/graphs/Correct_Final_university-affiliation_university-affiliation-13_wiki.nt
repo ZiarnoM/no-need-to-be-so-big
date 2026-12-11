@@ -1,0 +1,8 @@
+<http://dice-research.org/entity/The_University_Grants_Commission> <http://www.wikidata.org/prop/direct/P571> "29 March 1994" .
+<http://dice-research.org/entity/UGC> <http://dice-research.org/P-subsidiary> <http://www.wikidata.org/entity/Q4748684> .
+<http://www.wikidata.org/entity/Q19899403> <http://www.wikidata.org/prop/direct/P585> "1956" .
+<http://www.wikidata.org/entity/Q3345459> <http://www.wikidata.org/prop/direct/P571> "1956" .
+<http://www.wikidata.org/entity/Q3345459> <http://www.wikidata.org/prop/direct/P571> "29 March 1994" .
+<http://www.wikidata.org/entity/Q4748684> <http://www.wikidata.org/prop/direct/P1416> <http://dice-research.org/entity/UGC> .
+<http://www.wikidata.org/entity/Q4748684> <http://www.wikidata.org/prop/direct/P463> <http://dice-research.org/entity/UGC> .
+<http://www.wikidata.org/entity/Q4748684> <http://www.wikidata.org/prop/direct/P571> "1956" .

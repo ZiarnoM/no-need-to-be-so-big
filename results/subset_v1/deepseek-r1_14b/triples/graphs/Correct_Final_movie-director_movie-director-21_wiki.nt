@@ -1,0 +1,10 @@
+<http://www.wikidata.org/entity/Q111788> <http://www.wikidata.org/prop/direct/P136> <http://www.wikidata.org/entity/Q200092> .
+<http://www.wikidata.org/entity/Q111788> <http://www.wikidata.org/prop/direct/P161> <http://www.wikidata.org/entity/Q3436568> .
+<http://www.wikidata.org/entity/Q111788> <http://www.wikidata.org/prop/direct/P272> <http://www.wikidata.org/entity/Q1433745> .
+<http://www.wikidata.org/entity/Q111788> <http://www.wikidata.org/prop/direct/P577> "1972" .
+<http://www.wikidata.org/entity/Q111788> <http://www.wikidata.org/prop/direct/P57> <http://www.wikidata.org/entity/Q3436568> .
+<http://www.wikidata.org/entity/Q16259383> <http://www.wikidata.org/prop/direct/P57> <http://www.wikidata.org/entity/Q3436568> .
+<http://www.wikidata.org/entity/Q3436568> <http://www.wikidata.org/prop/direct/P106> <http://dice-research.org/entity/produced> .
+<http://www.wikidata.org/entity/Q3436568> <http://www.wikidata.org/prop/direct/P106> <http://dice-research.org/entity/production> .
+<http://www.wikidata.org/entity/Q3436568> <http://www.wikidata.org/prop/direct/P108> <http://www.wikidata.org/entity/Q1433745> .
+<http://www.wikidata.org/entity/Q3436568> <http://www.wikidata.org/prop/direct/P569> "16 March 1933" .

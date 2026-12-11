@@ -1,0 +1,8 @@
+run,variant,shallow_triples,already_in_g,new_triples,new_pair_links,true_statements,true_direct,true_path_le2,true_path_le3,true_gained,false_statements,false_path_le3,auroc_shortest_path
+-,G,0,0,0,0,33,0.0,0.848,1.0,0,0,,
+deepseek-r1_14b,G*,394,76,318,294,33,0.727,1.0,1.0,25,0,,
+deepseek-r1_14b,G+,0,0,0,0,33,0.0,0.848,1.0,0,0,,
+deepseek-r1_14b,G**,394,76,318,294,33,0.727,1.0,1.0,25,0,,
+gemma4_e2b,G*,274,41,233,215,33,0.545,0.939,1.0,19,0,,
+gemma4_e2b,G+,0,0,0,0,33,0.0,0.848,1.0,0,0,,
+gemma4_e2b,G**,274,41,233,215,33,0.545,0.939,1.0,19,0,,

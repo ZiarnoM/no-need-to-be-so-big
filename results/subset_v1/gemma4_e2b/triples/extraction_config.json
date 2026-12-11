@@ -1,0 +1,20 @@
+{
+  "run_dir": "results/subset_v1/gemma4_e2b",
+  "run_model": "gemma4:e2b",
+  "secondary_model": "gemma4:e2b",
+  "manifest": "experiments/subset_v1/manifest.csv",
+  "primary": "Babelscape/rebel-large",
+  "rebel": {
+    "num_beams": 3,
+    "num_return": 3
+  },
+  "theta_ratio": 0.6666666666666666,
+  "max_output_tokens": 4096,
+  "num_ctx": 8192,
+  "think": "auto",
+  "limit": null,
+  "pages_useful": 41,
+  "triples": 331,
+  "git_commit": "8417c54",
+  "finished_utc": "2026-12-11T12:50:16+00:00"
+}

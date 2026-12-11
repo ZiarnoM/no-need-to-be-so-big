@@ -1,0 +1,7 @@
+<http://dice-research.org/entity/Milton_Education_Village> <http://www.wikidata.org/prop/direct/P571> "2024" .
+<http://dice-research.org/entity/Milton_Education_Village_(MEV)> <http://www.wikidata.org/prop/direct/P571> "2024" .
+<http://www.wikidata.org/entity/Q2166701> <http://www.wikidata.org/prop/direct/P131> <http://dice-research.org/entity/Milton> .
+<http://www.wikidata.org/entity/Q2166701> <http://www.wikidata.org/prop/direct/P131> <http://www.wikidata.org/entity/Q425057> .
+<http://www.wikidata.org/entity/Q2166701> <http://www.wikidata.org/prop/direct/P159> <http://www.wikidata.org/entity/Q425057> .
+<http://www.wikidata.org/entity/Q4819632> <http://www.wikidata.org/prop/direct/P571> "2018" .
+<http://www.wikidata.org/entity/Q5159523> <http://www.wikidata.org/prop/direct/P131> <http://www.wikidata.org/entity/Q425057> .
